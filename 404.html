@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lost in the fog · Lakshya Jangra</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#cfd3da">
+<link rel="icon" href="/assets/icon-180.png">
+<style>
+@font-face{font-family:"Fraunces";font-style:normal;font-weight:100 900;font-display:swap;src:url("/assets/fonts/fraunces-latin-opsz-normal.woff2") format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:100 900;font-display:swap;src:url("/assets/fonts/inter-latin-wght-normal.woff2") format("woff2")}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{display:grid;place-items:center;text-align:center;padding:24px;overflow:hidden;color:#2b2350;background:linear-gradient(#e9e6ee,#cfd0dc 55%,#b9b8c8);font-family:"Inter",system-ui,sans-serif}
+main{position:relative;z-index:2;max-width:34rem}
+h1{margin:0 0 14px;font-family:"Fraunces",Georgia,serif;font-weight:700;font-size:clamp(40px,9vw,76px);line-height:1.02;letter-spacing:-.02em}
+p{margin:0 0 28px;font-size:clamp(16px,2.4vw,19px);line-height:1.55;color:#4a4468}
+a{display:inline-block;padding:14px 26px;border-radius:999px;color:#fff;font-weight:600;text-decoration:none;background:linear-gradient(100deg,#6a3df0,#e3266f 55%,#e85d04)}
+a:focus-visible{outline:3px solid #2b2350;outline-offset:3px}
+.village{position:fixed;left:0;right:0;bottom:0;width:100%;height:34vh;opacity:.16}
+.fog{position:fixed;inset:-20% -40%;z-index:1;pointer-events:none;background:radial-gradient(closest-side,rgba(255,255,255,.85),transparent) 0 70%/60% 50% repeat-x;animation:drift 46s linear infinite}
+@keyframes drift{to{background-position:-60vw 70%}}
+@media (prefers-reduced-motion:reduce){.fog{animation:none}}
+</style>
+</head>
+<body>
+<svg class="village" viewBox="0 0 1200 260" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path fill="#2b2350" d="M0 260V190h70v-46l46-34 46 34v46h60v-70h26v-26h44v26h26v70h64v-58c0-30 20-52 46-60V48h6v24c26 8 46 30 46 60v58h70v-40h110v40h60v-52l52-40 52 40v52h44v-96h12v-22h64v22h12v96h54v-34h96v34h48v-50l46-34 46 34v50h70v70z"/></svg>
+<div class="fog" aria-hidden="true"></div>
+<main>
+  <h1>Lost in the fog.</h1>
+  <p>There's a whole website behind this page, I promise. It just isn't at this address.</p>
+  <a href="/">Take me home</a>
+</main>
+</body>
+</html>

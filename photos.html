@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One day in 37 photos · Lakshya Jangra</title>
+<meta name="description" content="37 photos, each placed at the minute it was taken. Scroll to move the sun.">
+<meta property="og:title" content="One day. It took me seven months.">
+<meta property="og:description" content="37 photos, each placed at the minute it was taken. Scroll to move the sun.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lakshya Jangra">
+<meta property="og:url" content="https://lakshyakj-source.github.io/photos.html">
+<meta property="og:image" content="https://lakshyakj-source.github.io/assets/share-photos.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The words One day, it took me seven months, over a purple dawn">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://lakshyakj-source.github.io/photos.html">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<meta name="theme-color" content="#0d0b22">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236a3df0'/%3E%3Cstop offset='.5' stop-color='%23e3266f'/%3E%3Cstop offset='1' stop-color='%23ff7a1a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='27' font-weight='700' text-anchor='middle' fill='white'%3ELJ%3C/text%3E%3C/svg%3E">
+<script>document.documentElement.className = 'js';</script>
+<style>
+@font-face{font-family:"Fraunces";font-style:normal;font-weight:100 900;font-display:swap;src:url("assets/fonts/fraunces-latin-opsz-normal.woff2") format("woff2")}
+@font-face{font-family:"Fraunces";font-style:italic;font-weight:100 900;font-display:swap;src:url("assets/fonts/fraunces-latin-opsz-italic.woff2") format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:100 900;font-display:swap;src:url("assets/fonts/inter-latin-wght-normal.woff2") format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-style:normal;font-weight:400;font-display:swap;src:url("assets/fonts/jetbrains-mono-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-style:normal;font-weight:500;font-display:swap;src:url("assets/fonts/jetbrains-mono-latin-500-normal.woff2") format("woff2")}
+:root{
+  --font-display:"Fraunces", Georgia, "Times New Roman", serif;
+  --font-body:"Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono:"JetBrains Mono", ui-monospace, "Cascadia Code", Consolas, monospace;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --bar:64px; --disc:clamp(104px,13vw,190px);
+}
+*,*::before,*::after{box-sizing:border-box}
+*{margin:0;padding:0}
+html{background:#15122e;scroll-behavior:smooth;scroll-padding-top:calc(var(--bar) + 24px);-webkit-text-size-adjust:100%}
+body{font-family:var(--font-body);font-size:17px;line-height:1.6;color:#f4f1ff;overflow-x:hidden;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;transition:color .45s linear}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+body.day{color:#15122e}
+img{display:block;max-width:100%;height:auto}
+button{font:inherit;color:inherit;background:none;border:0}
+a{color:inherit}
+:focus-visible{outline:2.5px solid currentColor;outline-offset:4px;border-radius:12px}
+.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{width:min(1240px,100% - 96px);margin-inline:auto}
+.skip{position:absolute;left:16px;top:-80px;z-index:200;background:#fff;color:#15122e;padding:10px 16px;border-radius:999px;text-decoration:none;font-weight:600}
+.skip:focus{top:14px}
+
+/* ---------- The sky, the sun and the moon ---------- */
+.sky,.stars{position:fixed;inset:0;pointer-events:none}
+.sky{z-index:-4;background:linear-gradient(#0d0b22,#2b1f58)}
+.stars{z-index:-3}
+.stars i{position:absolute;border-radius:50%;background:#fff;animation:tw 4s ease-in-out infinite alternate}
+@keyframes tw{from{opacity:.25}to{opacity:.9}}
+.disc{position:fixed;left:0;top:0;z-index:-2;width:var(--disc);height:var(--disc);margin:calc(var(--disc)/-2);border-radius:50%;pointer-events:none;will-change:transform}
+.disc::before{content:"";position:absolute;inset:-130%;border-radius:50%}
+.disc{transition:opacity .7s ease}
+.disc.veil{opacity:.2}
+.disc b{position:absolute;inset:0;background-size:100% 100%}
+.sun{transform:translate(-50vw,120vh)}
+.sun::before{background:radial-gradient(closest-side,rgba(255,206,120,.75),rgba(255,176,98,.32) 42%,rgba(255,160,90,0) 100%)}
+.sun b{background-image:url("assets/media/day/the-sun.webp")}
+.sun b::after{content:"";position:absolute;inset:1.2% .6%;border-radius:50%;background:#ff6a34;mix-blend-mode:multiply;opacity:var(--low,0)}
+.moon{transform:translate(86vw,82vh)}
+.moon::before{background:radial-gradient(closest-side,rgba(214,206,255,.34),rgba(170,150,255,.12) 45%,rgba(150,130,255,0) 100%)}
+.moon b{background-image:url("assets/media/day/the-moon.webp")}
+
+/* ---------- Top bar with the clock ---------- */
+.bar{position:sticky;top:0;z-index:50;height:var(--bar)}
+.bar .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:100%}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:14.5px;justify-self:start;color:#fff;background:rgba(21,18,46,.62);border-radius:14px;padding:3px 14px 3px 3px;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.brand span:first-child{width:36px;height:36px;border-radius:11px;background:linear-gradient(100deg,#6a3df0 0%,#e3266f 52%,#e8620a 100%);display:grid;place-items:center;color:#fff;font-family:var(--font-display);font-weight:700;font-size:15px;letter-spacing:.02em}
+.clock{font-family:var(--font-mono);font-weight:500;font-size:19px;letter-spacing:.02em;padding:7px 16px;border-radius:999px;color:#fff;background:rgba(21,18,46,.62);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.home{justify-self:end;white-space:nowrap;display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-size:14.5px;font-weight:600;padding:9px 16px;border-radius:999px;color:#fff;background:rgba(21,18,46,.62);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.home:hover{background:#15122e}
+.scale{position:fixed;z-index:40;right:26px;top:17vh;height:68vh;width:34px;display:none;cursor:pointer}
+.scale::before{content:"";position:absolute;right:0;top:0;bottom:0;width:1px;background:currentColor;opacity:.35}
+.scale i{position:absolute;right:0;width:9px;height:1.5px;background:currentColor;opacity:.75}
+.scale b{position:absolute;right:17px;transform:translateY(-50%);font:500 11px/1 var(--font-mono)}
+.scale em{position:absolute;right:-5px;top:0;width:11px;height:11px;margin-top:-5.5px;border-radius:50%;background:#ff8a2a;box-shadow:0 0 0 3px rgba(255,138,42,.3)}
+.js .scale{display:none;transition:opacity .5s}
+.scale.off{opacity:0;pointer-events:none}
+@media (min-width:1420px){.js .scale{display:block}}
+
+/* ---------- Opening ---------- */
+.open{min-height:calc(100svh - var(--bar));display:grid;align-content:center;padding-bottom:9vh}
+h1,h2{font-family:var(--font-display);font-weight:600;letter-spacing:-.02em;line-height:1.04;text-wrap:balance}
+h1{font-size:clamp(50px,9.2vw,138px)}
+.grad{background:linear-gradient(100deg,#b7a4ff 0%,#ff6ea6 50%,#ffb072 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.open p,.say p,.made p,.again p{text-wrap:pretty}
+.open p{margin-top:28px;font-size:clamp(18px,1.7vw,22px);line-height:1.5;max-width:35ch}
+
+/* ---------- Photos ---------- */
+.row{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:start;margin-bottom:clamp(84px,14vh,150px)}
+.shot{grid-column:var(--c);margin-top:var(--y,0)}
+.frame{display:block;position:relative;width:min(100%,calc((100svh - 160px) * var(--r)));aspect-ratio:var(--r);border-radius:18px;overflow:hidden;cursor:zoom-in;box-shadow:0 30px 70px -34px rgba(12,8,34,.6);background:rgba(120,110,160,.25)}
+.frame img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+@media (hover:hover){.frame:hover img{transform:scale(1.03)}}
+figcaption{display:flex;align-items:baseline;gap:14px;margin-top:14px;font-size:16px;font-weight:500;line-height:1.4;max-width:calc((100svh - 160px) * var(--r))}
+figcaption time{font:500 15px/1.4 var(--font-mono)}
+figcaption small{margin-left:auto;font:400 13px/1.4 var(--font-mono);white-space:nowrap}
+.js .shot{opacity:0;translate:0 26px;transition:opacity .9s var(--ease),translate .9s var(--ease)}
+.js .shot.in{opacity:1;translate:0 0}
+
+/* ---------- Things said between photos ---------- */
+.say{min-height:86svh;display:grid;align-content:center;margin-bottom:clamp(84px,14vh,150px)}
+.say h2{font-size:clamp(38px,6.2vw,92px);max-width:15ch}
+.say p{margin-top:20px;font-size:clamp(18px,1.7vw,22px)}
+.say.mid{justify-items:center;text-align:center}
+.say.short{min-height:0;padding-top:4vh;margin-bottom:56px}
+
+/* ---------- After midnight ---------- */
+.made{padding-top:12vh}
+.made h2{font-size:clamp(38px,6.2vw,92px);max-width:13ch}
+.made .wrap>p{margin-top:20px;font-size:clamp(18px,1.7vw,22px);max-width:38ch}
+.pair,.three{display:grid;gap:24px;margin-top:72px}
+.pair{grid-template-columns:1fr 1fr}
+.three{grid-template-columns:repeat(3,1fr)}
+.pair .frame,.three .frame{width:100%}
+.pair figcaption,.three figcaption{max-width:none}
+.river-note{margin-top:120px!important}
+.river{margin-top:26px;overflow-x:auto;overflow-y:hidden;cursor:grab;scrollbar-color:rgba(255,255,255,.4) transparent;-webkit-overflow-scrolling:touch}
+.river.drag{cursor:grabbing;scroll-behavior:auto;user-select:none}
+.river img{height:min(64svh,620px);width:auto;max-width:none;pointer-events:none}
+.again{display:grid;grid-template-columns:5fr 6fr;gap:40px 72px;align-items:center;min-height:100svh;margin-top:90px}
+.again h2{font-size:clamp(38px,5vw,74px)}
+.again p{margin-top:24px;font-size:clamp(17px,1.4vw,19px);max-width:46ch}
+.again p+p{margin-top:30px}
+.bigsun{position:relative;filter:drop-shadow(0 0 90px rgba(255,170,90,.38))}
+.bigsun img{width:100%}
+.spot{position:absolute;width:26px;height:26px;margin:-13px;border-radius:50%;border:1.5px solid #4a1d4e}
+.spot b{position:absolute;left:36px;top:50%;transform:translateY(-50%);white-space:nowrap;font:500 13px/1.35 var(--font-mono);color:#3a1440}
+.spot em{position:absolute;right:38px;top:50%;width:.916cqw;height:.916cqw;min-width:0;transform:translateY(-50%);border-radius:50%;background:#2a4bd0}
+.spot i{position:absolute;right:52px;top:50%;transform:translateY(-50%);white-space:nowrap;font:500 13px/1.35 var(--font-mono);color:#2341b8}
+.bigsun{container-type:inline-size}
+footer{margin-top:110px;padding-bottom:44px;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between;border-top:1px solid rgba(255,255,255,.18);padding-top:28px}
+footer p{max-width:60ch}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:12px 20px;border-radius:999px;border:1.5px solid rgba(255,255,255,.35);font-weight:600;font-size:15px;line-height:1.2;text-decoration:none}
+.btn:hover{border-color:#fff}
+
+/* ---------- Large view ---------- */
+.lightbox{border:0;padding:0;background:transparent;margin:auto;max-width:96vw;max-height:96vh;overflow:visible;color:#fff}
+.lightbox::backdrop{background:rgba(8,6,20,.92)}
+.lightbox img{max-width:min(1400px,92vw);max-height:84vh;width:auto;border-radius:12px;margin:auto}
+.lightbox figcaption{display:block;text-align:center;font-size:15px;max-width:none}
+.lb{position:fixed;z-index:2;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:rgba(21,18,46,.72);border:1px solid rgba(255,255,255,.35);color:#fff;cursor:pointer}
+.lb-close{top:18px;right:18px}.lb-prev{left:18px;top:calc(50% - 23px)}.lb-next{right:18px;top:calc(50% - 23px)}
+
+@media (max-width:760px){
+  .wrap{width:calc(100% - 36px)}
+  .brand span:last-child,.home span{display:none}
+  .brand{padding:3px}
+  .home{padding:0;width:42px;height:42px;justify-content:center}
+  .row{display:block;margin-bottom:0}
+  .row .shot{width:var(--m,100%);margin:0 0 76px}
+  .row .shot.r{margin-left:auto}
+  .row .frame,.row figcaption{width:100%;max-width:none}
+  .say{min-height:78svh}
+  .say.short{margin-bottom:44px}
+  .pair{grid-template-columns:1fr;gap:48px}
+  .three{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-18px;padding-inline:18px;gap:16px}
+  .three .shot{flex:0 0 72vw;scroll-snap-align:center}
+  .again{grid-template-columns:1fr;margin-top:60px}
+  .spot b,.spot i{font-size:11px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .disc{display:none}
+  .stars i{animation:none;opacity:.6}
+  .js .shot{opacity:1;translate:0 0;transition:none}
+  body,.frame img{transition:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#t0540">Skip to the photos</a>
+<div class="sky" aria-hidden="true"></div>
+<div class="stars" aria-hidden="true"></div>
+<div class="disc moon" aria-hidden="true"><b></b></div>
+<div class="disc sun" aria-hidden="true"><b></b></div>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Lakshya Jangra, main page"><span aria-hidden="true">LJ</span><span>Lakshya Jangra</span></a>
+    <div class="clock" aria-hidden="true">04:50</div>
+    <a class="home" href="index.html#gallery" aria-label="Main page"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-7-7 7 7 7"/></svg><span>Main page</span></a>
+  </div>
+</header>
+<div class="scale" aria-hidden="true"><i style="top:3.70%"></i><i style="top:4.17%"></i><i style="top:8.43%"></i><i style="top:9.07%"></i><i style="top:9.17%"></i><i style="top:18.43%"></i><i style="top:19.72%"></i><i style="top:20.09%"></i><i style="top:24.26%"></i><i style="top:24.72%"></i><i style="top:25.09%"></i><i style="top:25.28%"></i><i style="top:25.83%"></i><i style="top:29.63%"></i><i style="top:46.57%"></i><i style="top:55.56%"></i><i style="top:60.83%"></i><i style="top:69.07%"></i><i style="top:69.35%"></i><i style="top:70.00%"></i><i style="top:70.65%"></i><i style="top:70.93%"></i><i style="top:72.78%"></i><i style="top:75.09%"></i><i style="top:76.20%"></i><i style="top:76.94%"></i><i style="top:77.31%"></i><i style="top:77.41%"></i><i style="top:81.39%"></i><i style="top:81.57%"></i><i style="top:83.43%"></i><i style="top:86.02%"></i><i style="top:93.98%"></i><i style="top:94.72%"></i><i style="top:94.91%"></i><i style="top:96.30%"></i><i style="top:97.69%"></i><b style="top:5.56%">6</b><b style="top:22.22%">9</b><b style="top:38.89%">12</b><b style="top:55.56%">15</b><b style="top:72.22%">18</b><b style="top:88.89%">21</b><em></em></div>
+
+<main>
+  <section class="open wrap">
+    <h1>One day.<br>It took me <span class="grad">seven&nbsp;months.</span></h1>
+    <p>37 photos from my phone, each one placed at the minute it was taken. Scroll to move the sun.</p>
+  </section>
+
+  <section class="wrap" aria-label="Photos by time of day">
+    <div class="row">
+      <figure class="shot" id="t0540" data-t="340" style="--c:1 / 7;--y:0px;--m:100%;--r:0.7500">
+        <button class="frame" type="button" data-src="assets/media/day/rishikesh-wet-bridge-at-dawn.jpg" data-caption="05:40 · Rain, lamps, nobody · 2 July 2026"><img src="assets/media/day/rishikesh-wet-bridge-at-dawn-s.jpg" srcset="assets/media/day/rishikesh-wet-bridge-at-dawn-s.jpg 750w, assets/media/day/rishikesh-wet-bridge-at-dawn.jpg 1200w" sizes="(max-width:760px) 100vw, 43vw" width="1200" height="1600" alt="Wet footbridge at dawn, lamplight reflected along the floor" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-07-02T05:40">05:40</time><span>Rain, lamps, nobody</span><small>2 July</small></figcaption>
+      </figure>
+      <figure class="shot r" id="t0545" data-t="345" style="--c:8 / 13;--y:230px;--m:82%;--r:0.7500">
+        <button class="frame" type="button" data-src="assets/media/day/rishikesh-hanuman-bridge.jpg" data-caption="05:45 · Hanuman at the gate · 2 July 2026"><img src="assets/media/day/rishikesh-hanuman-bridge-s.jpg" srcset="assets/media/day/rishikesh-hanuman-bridge-s.jpg 750w, assets/media/day/rishikesh-hanuman-bridge.jpg 1200w" sizes="(max-width:760px) 82vw, 36vw" width="1200" height="1600" alt="Footbridge leading to a tall wall painted with Hanuman, green hills behind" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-07-02T05:45">05:45</time><span>Hanuman at the gate</span><small>2 July</small></figcaption>
+      </figure>
+    </div>
+    <div class="row">
+      <figure class="shot" id="t0631" data-t="391" style="--c:3 / 9;--y:0px;--m:100%;--r:0.7500">
+        <button class="frame" type="button" data-src="assets/media/day/above-the-clouds.jpg" data-caption="06:31 · Above the weather · 3 September 2026"><img src="assets/media/day/above-the-clouds-s.jpg" srcset="assets/media/day/above-the-clouds-s.jpg 750w, assets/media/day/above-the-clouds.jpg 1200w" sizes="(max-width:760px) 100vw, 43vw" width="1200" height="1600" alt="Clouds from a plane window, with a red wing tip" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-09-03T06:31">06:31</time><span>Above the weather</span><small>3 September</small></figcaption>
+      </figure>
+    </div>
+    <div class="row">
+      <figure class="shot" id="t0638" data-t="398" style="--c:1 / 6;--y:0px;--m:82%;--r:0.7500">
+        <button class="frame" type="button" data-src="assets/media/day/rishikesh-flower-tunnel.jpg" data-caption="06:38 · Through the flower tunnel · 5 July 2026"><img src="assets/media/day/rishikesh-flower-tunnel-s.jpg" srcset="assets/media/day/rishikesh-flower-tunnel-s.jpg 750w, assets/media/day/rishikesh-flower-tunnel.jpg 1200w" sizes="(max-width:760px) 82vw, 36vw" width="1200" height="1600" alt="Stone path under arches covered in pink bougainvillea" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-07-05T06:38">06:38</time><span>Through the flower tunnel</span><small>5 July</small></figcaption>
+      </figure>
+      <figure class="shot" id="t0639" data-t="399" style="--c:7 / 13;--y:210px;--m:100%;--r:0.7500">
+        <button class="frame" type="button" data-src="assets/media/day/lotus-with-a-beetle.jpg" data-caption="06:39 · Breakfast for one · 5 July 2026"><img src="assets/media/day/lotus-with-a-beetle-s.jpg" srcset="assets/media/day/lotus-with-a-beetle-s.jpg 750w, assets/media/day/lotus-with-a-beetle.jpg 1200w" sizes="(max-width:760px) 100vw, 43vw" width="1200" height="1600" alt="Brown beetle sitting in the middle of a pink flower" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-07-05T06:39">06:39</time><span>Breakfast for one</span><small>5 July</small></figcaption>
+      </figure>
+    </div>
+    <div class="row">
+      <figure class="shot" id="t0819" data-t="499" style="--c:2 / 8;--y:0px;--m:100%;--r:0.8525">
+        <button class="frame" type="button" data-src="assets/media/day/pink-lotus.jpg" data-caption="08:19 · Wide awake · 6 July 2026"><img src="assets/media/day/pink-lotus-s.jpg" srcset="assets/media/day/pink-lotus-s.jpg 852w, assets/media/day/pink-lotus.jpg 1364w" sizes="(max-width:760px) 100vw, 43vw" width="1364" height="1600" alt="Open pale pink lotus above large green leaves" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-07-06T08:19">08:19</time><span>Wide awake</span><small>6 July</small></figcaption>
+      </figure>
+    </div>
+    <div class="row">
+      <figure class="shot" id="t0833" data-t="513" style="--c:1 / 8;--y:0px;--m:100%;--r:1.3333">
+        <button class="frame" type="button" data-src="assets/media/day/lake-sky.jpg" data-caption="08:33 · The lake, still half asleep · 26 July 2026"><img src="assets/media/day/lake-sky-s.jpg" srcset="assets/media/day/lake-sky-s.jpg 1000w, assets/media/day/lake-sky.jpg 1600w" sizes="(max-width:760px) 100vw, 50vw" width="1600" height="1200" alt="Grey morning clouds over a wide lake" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-07-26T08:33">08:33</time><span>The lake, still half asleep</span><small>26 July</small></figcaption>
+      </figure>
+      <figure class="shot r" id="t0837" data-t="517" style="--c:9 / 13;--y:200px;--m:76%;--r:0.8525">
+        <button class="frame" type="button" data-src="assets/media/day/pigeon-on-silver.jpg" data-caption="08:37 · Pigeon on silver · 26 July 2026"><img src="assets/media/day/pigeon-on-silver-s.jpg" srcset="assets/media/day/pigeon-on-silver-s.jpg 852w, assets/media/day/pigeon-on-silver.jpg 1364w" sizes="(max-width:760px) 76vw, 29vw" width="1364" height="1600" alt="Pigeon on a pole in front of glittering water" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-07-26T08:37">08:37</time><span>Pigeon on silver</span><small>26 July</small></figcaption>
+      </figure>
+    </div>
+    <div class="row">
+      <figure class="shot" id="t0922" data-t="562" style="--c:6 / 12;--y:0px;--m:100%;--r:0.7500">
+        <button class="frame" type="button" data-src="assets/media/day/kite.jpg" data-caption="09:22 · Kite in the canopy · 26 July 2026"><img src="assets/media/day/kite-s.jpg" srcset="assets/media/day/kite-s.jpg 750w, assets/media/day/kite.jpg 1200w" sizes="(max-width:760px) 100vw, 43vw" width="1200" height="1600" alt="Brown kite perched among branches and green leaves" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-07-26T09:22">09:22</time><span>Kite in the canopy</span><small>26 July</small></figcaption>
+      </figure>
+    </div>
+    <div class="row">
+      <figure class="shot" id="t0927" data-t="567" style="--c:1 / 6;--y:0px;--m:82%;--r:0.9144">
+        <button class="frame" type="button" data-src="assets/media/day/lime-butterfly.jpg" data-caption="09:27 · Lime butterfly · 3 July 2026"><img src="assets/media/day/lime-butterfly-s.jpg" srcset="assets/media/day/lime-butterfly-s.jpg 914w, assets/media/day/lime-butterfly.jpg 1463w" sizes="(max-width:760px) 82vw, 36vw" width="1463" height="1600" alt="Black and cream butterfly on a green bush" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-07-03T09:27">09:27</time><span>Lime butterfly</span><small>3 July</small></figcaption>
+      </figure>
+      <figure class="shot" id="t0931" data-t="571" style="--c:7 / 13;--y:190px;--m:100%;--r:1.0133">
+        <button class="frame" type="button" data-src="assets/media/day/yellow-butterfly.jpg" data-caption="09:31 · The yellow one, briefly · 3 July 2026"><img src="assets/media/day/yellow-butterfly-s.jpg" srcset="assets/media/day/yellow-butterfly-s.jpg 1000w, assets/media/day/yellow-butterfly.jpg 1600w" sizes="(max-width:760px) 100vw, 43vw" width="1600" height="1579" alt="Bright yellow butterfly on a dark bush" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-07-03T09:31">09:31</time><span>The yellow one, briefly</span><small>3 July</small></figcaption>
+      </figure>
+    </div>
+    <div class="row">
+      <figure class="shot" id="t0933" data-t="573" style="--c:1 / 7;--y:0px;--m:100%;--r:0.9375">
+        <button class="frame" type="button" data-src="assets/media/day/water-lily.jpg" data-caption="09:33 · Water lily, showing off · 6 July 2026"><img src="assets/media/day/water-lily-s.jpg" srcset="assets/media/day/water-lily-s.jpg 938w, assets/media/day/water-lily.jpg 1500w" sizes="(max-width:760px) 100vw, 43vw" width="1500" height="1600" alt="Magenta water lily above dark water" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-07-06T09:33">09:33</time><span>Water lily, showing off</span><small>6 July</small></figcaption>
+      </figure>
+      <figure class="shot" id="t0939" data-t="579" style="--c:7 / 13;--y:420px;--m:100%;--r:1.3937">
+        <button class="frame" type="button" data-src="assets/media/day/two-turtles.jpg" data-caption="09:39 · Two turtles, one rock · 26 July 2026"><img src="assets/media/day/two-turtles-s.jpg" srcset="assets/media/day/two-turtles-s.jpg 1000w, assets/media/day/two-turtles.jpg 1600w" sizes="(max-width:760px) 100vw, 43vw" width="1600" height="1148" alt="Two turtles resting on a rock in a lake" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-07-26T09:39">09:39</time><span>Two turtles, one rock</span><small>26 July</small></figcaption>
+      </figure>
+    </div>
+    <div class="row">
+      <figure class="shot" id="t1020" data-t="620" style="--c:4 / 10;--y:0px;--m:100%;--r:0.7500">
+        <button class="frame" type="button" data-src="assets/media/day/coffee-break.jpg" data-caption="10:20 · Coffee break · 19 May 2026"><img src="assets/media/day/coffee-break-s.jpg" srcset="assets/media/day/coffee-break-s.jpg 750w, assets/media/day/coffee-break.jpg 1200w" sizes="(max-width:760px) 100vw, 43vw" width="1200" height="1600" alt="Lakshya in a cap, drinking coffee in a cane chair by a window" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-05-19T10:20">10:20</time><span>Coffee break</span><small>19 May</small></figcaption>
+      </figure>
+    </div>
+    <div class="say mid"><h2>Three hours without a photo.</h2><p>Must have been lunch.</p></div>
+    <div class="row">
+      <figure class="shot" id="t1323" data-t="803" style="--c:2 / 7;--y:0px;--m:100%;--r:0.7500">
+        <button class="frame" type="button" data-src="assets/media/day/campus.jpg" data-caption="13:23 · Campus, after lunch · 22 October 2026"><img src="assets/media/day/campus-s.jpg" srcset="assets/media/day/campus-s.jpg 750w, assets/media/day/campus.jpg 1200w" sizes="(max-width:760px) 100vw, 36vw" width="1200" height="1600" alt="Lakshya in a navy shirt on a green campus lawn" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-10-22T13:23">13:23</time><span>Campus, after lunch</span><small>22 October</small></figcaption>
+      </figure>
+    </div>
+    <div class="row">
+      <figure class="shot" id="t1500" data-t="900" style="--c:1 / 7;--y:0px;--m:100%;--r:0.9613">
+        <button class="frame" type="button" data-src="assets/media/day/swallowtail.jpg" data-caption="15:00 · Swallowtail on the wall · 28 July 2026"><img src="assets/media/day/swallowtail-s.jpg" srcset="assets/media/day/swallowtail-s.jpg 961w, assets/media/day/swallowtail.jpg 1538w" sizes="(max-width:760px) 100vw, 43vw" width="1538" height="1600" alt="Large black swallowtail butterfly with its wings open on a cream wall" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-07-28T15:00">15:00</time><span>Swallowtail on the wall</span><small>28 July</small></figcaption>
+      </figure>
+      <figure class="shot r" id="t1557" data-t="957" style="--c:8 / 13;--y:260px;--m:82%;--r:0.7500">
+        <button class="frame" type="button" data-src="assets/media/day/kavalur-yellow-telescope.jpg" data-caption="15:57 · A telescope, waiting for night · 20 May 2026"><img src="assets/media/day/kavalur-yellow-telescope-s.jpg" srcset="assets/media/day/kavalur-yellow-telescope-s.jpg 750w, assets/media/day/kavalur-yellow-telescope.jpg 1200w" sizes="(max-width:760px) 82vw, 36vw" width="1200" height="1600" alt="Large telescope between two bright yellow arms of its mount" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-05-20T15:57">15:57</time><span>A telescope, waiting for night</span><small>20 May</small></figcaption>
+      </figure>
+    </div>
+    <div class="say"><h2>Eleven of these photos come from the next ninety minutes.</h2><p>I blame the light.</p></div>
+    <div class="row">
+      <figure class="shot" id="t1726" data-t="1046" style="--c:1 / 7;--y:0px;--m:100%;--r:0.7500">
+        <button class="frame" type="button" data-src="assets/media/day/temple.jpg" data-caption="17:26 · Temple, every inch of it · 11 October 2026"><img src="assets/media/day/temple-s.jpg" srcset="assets/media/day/temple-s.jpg 750w, assets/media/day/temple.jpg 1200w" sizes="(max-width:760px) 100vw, 43vw" width="1200" height="1600" alt="Painted temple tower with brass pillars and marigold garlands" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-10-11T17:26">17:26</time><span>Temple, every inch of it</span><small>11 October</small></figcaption>
+      </figure>
+      <figure class="shot r" id="t1729" data-t="1049" style="--c:8 / 13;--y:250px;--m:82%;--r:0.7500">
+        <button class="frame" type="button" data-src="assets/media/day/window-seat.jpg" data-caption="17:29 · Window seat · 10 November 2026"><img src="assets/media/day/window-seat-s.jpg" srcset="assets/media/day/window-seat-s.jpg 750w, assets/media/day/window-seat.jpg 1200w" sizes="(max-width:760px) 82vw, 36vw" width="1200" height="1600" alt="Hand held up to an aeroplane window at sunset" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-11-10T17:29">17:29</time><span>Window seat</span><small>10 November</small></figcaption>
+      </figure>
+    </div>
+    <div class="row">
+      <figure class="shot" id="t1736" data-t="1056" style="--c:2 / 7;--y:0px;--m:82%;--r:0.6869">
+        <button class="frame" type="button" data-src="assets/media/day/portrait.jpg" data-caption="17:36 · The wall had good light · 17 October 2026"><img src="assets/media/day/portrait-s.jpg" srcset="assets/media/day/portrait-s.jpg 687w, assets/media/day/portrait.jpg 1099w" sizes="(max-width:760px) 82vw, 36vw" width="1099" height="1600" alt="Lakshya looking to one side in warm evening light" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-10-17T17:36">17:36</time><span>The wall had good light</span><small>17 October</small></figcaption>
+      </figure>
+      <figure class="shot" id="t1743" data-t="1063" style="--c:7 / 13;--y:200px;--m:100%;--r:0.7500">
+        <button class="frame" type="button" data-src="assets/media/day/sunset-tree.jpg" data-caption="17:43 · One tree, no hurry · 29 November 2026"><img src="assets/media/day/sunset-tree-s.jpg" srcset="assets/media/day/sunset-tree-s.jpg 750w, assets/media/day/sunset-tree.jpg 1200w" sizes="(max-width:760px) 100vw, 43vw" width="1200" height="1600" alt="Dark tree against a pink evening sky, a hill far behind" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-11-29T17:43">17:43</time><span>One tree, no hurry</span><small>29 November</small></figcaption>
+      </figure>
+    </div>
+    <div class="row">
+      <figure class="shot" id="t1746" data-t="1066" style="--c:3 / 9;--y:0px;--m:100%;--r:0.7500">
+        <button class="frame" type="button" data-src="assets/media/day/marigold-field.jpg" data-caption="17:46 · Marigold season · 29 November 2026"><img src="assets/media/day/marigold-field-s.jpg" srcset="assets/media/day/marigold-field-s.jpg 750w, assets/media/day/marigold-field.jpg 1200w" sizes="(max-width:760px) 100vw, 43vw" width="1200" height="1600" alt="Lakshya in a red kurta with open arms in a field of marigolds" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-11-29T17:46">17:46</time><span>Marigold season</span><small>29 November</small></figcaption>
+      </figure>
+    </div>
+    <div class="row">
+      <figure class="shot" id="t1806" data-t="1086" style="--c:1 / 13;--y:0px;--m:100%;--r:1.6667">
+        <button class="frame" type="button" data-src="assets/media/day/red-sunset.jpg" data-caption="18:06 · The whole sky went red · 15 December 2026"><img src="assets/media/day/red-sunset-s.jpg" srcset="assets/media/day/red-sunset-s.jpg 1000w, assets/media/day/red-sunset.jpg 1600w" sizes="(max-width:760px) 100vw, 86vw" width="1600" height="960" alt="Red and purple clouds over a dark line of trees" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-12-15T18:06">18:06</time><span>The whole sky went red</span><small>15 December</small></figcaption>
+      </figure>
+    </div>
+    <div class="row">
+      <figure class="shot" id="t1831" data-t="1111" style="--c:7 / 13;--y:0px;--m:100%;--r:0.8331">
+        <button class="frame" type="button" data-src="assets/media/day/maroon-kurta.jpg" data-caption="18:31 · Maroon, on purpose · 5 September 2026"><img src="assets/media/day/maroon-kurta-s.jpg" srcset="assets/media/day/maroon-kurta-s.jpg 833w, assets/media/day/maroon-kurta.jpg 1333w" sizes="(max-width:760px) 100vw, 43vw" width="1333" height="1600" alt="Lakshya smiling in a maroon kurta, striped with evening light" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-09-05T18:31">18:31</time><span>Maroon, on purpose</span><small>5 September</small></figcaption>
+      </figure>
+    </div>
+    <div class="row">
+      <figure class="shot" id="t1843" data-t="1123" style="--c:1 / 6;--y:0px;--m:82%;--r:0.7500">
+        <button class="frame" type="button" data-src="assets/media/day/hello-calf.jpg" data-caption="18:43 · Hello, calf · 28 June 2026"><img src="assets/media/day/hello-calf-s.jpg" srcset="assets/media/day/hello-calf-s.jpg 750w, assets/media/day/hello-calf.jpg 1200w" sizes="(max-width:760px) 82vw, 36vw" width="1200" height="1600" alt="A hand resting on the head of a white and brown calf" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-06-28T18:43">18:43</time><span>Hello, calf</span><small>28 June</small></figcaption>
+      </figure>
+      <figure class="shot" id="t1851" data-t="1131" style="--c:7 / 13;--y:220px;--m:100%;--r:0.8931">
+        <button class="frame" type="button" data-src="assets/media/day/peacock-next-door.jpg" data-caption="18:51 · The neighbour, dressed up · 28 June 2026"><img src="assets/media/day/peacock-next-door-s.jpg" srcset="assets/media/day/peacock-next-door-s.jpg 893w, assets/media/day/peacock-next-door.jpg 1429w" sizes="(max-width:760px) 100vw, 43vw" width="1429" height="1600" alt="Peacock with a long tail sitting on a pole beside a house" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-06-28T18:51">18:51</time><span>The neighbour, dressed up</span><small>28 June</small></figcaption>
+      </figure>
+    </div>
+    <div class="say short"><h2>51 seconds apart.</h2><p>I only turned around.</p></div>
+    <div class="row">
+      <figure class="shot" id="t1855" data-t="1135" style="--c:1 / 6;--y:0px;--m:100%;--r:0.8719">
+        <button class="frame" type="button" data-src="assets/media/day/rishikesh-sunset.jpg" data-caption="18:55 · This way, the sunset · 2 July 2026"><img src="assets/media/day/rishikesh-sunset-s.jpg" srcset="assets/media/day/rishikesh-sunset-s.jpg 872w, assets/media/day/rishikesh-sunset.jpg 1395w" sizes="(max-width:760px) 100vw, 36vw" width="1395" height="1600" alt="Sun going down over the river, a suspension bridge to the right" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-07-02T18:55">18:55</time><span>This way, the sunset</span><small>2 July</small></figcaption>
+      </figure>
+      <figure class="shot" id="t1856" data-t="1136" style="--c:6 / 13;--y:130px;--m:100%;--r:1.6667">
+        <button class="frame" type="button" data-src="assets/media/day/rishikesh-storm-cloud.jpg" data-caption="18:56 · That way, a storm · 2 July 2026"><img src="assets/media/day/rishikesh-storm-cloud-s.jpg" srcset="assets/media/day/rishikesh-storm-cloud-s.jpg 1000w, assets/media/day/rishikesh-storm-cloud.jpg 1600w" sizes="(max-width:760px) 100vw, 50vw" width="1600" height="960" alt="Huge white storm cloud against a deep blue sky" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-07-02T18:56">18:56</time><span>That way, a storm</span><small>2 July</small></figcaption>
+      </figure>
+    </div>
+    <div class="row">
+      <figure class="shot" id="t1939" data-t="1179" style="--c:2 / 12;--y:0px;--m:100%;--r:1.3333">
+        <button class="frame" type="button" data-src="assets/media/day/temple-in-lights.jpg" data-caption="19:39 · All the lights on · 26 July 2026"><img src="assets/media/day/temple-in-lights-s.jpg" srcset="assets/media/day/temple-in-lights-s.jpg 1000w, assets/media/day/temple-in-lights.jpg 1600w" sizes="(max-width:760px) 100vw, 72vw" width="1600" height="1200" alt="White, many-tiered dome lit up at night" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-07-26T19:39">19:39</time><span>All the lights on</span><small>26 July</small></figcaption>
+      </figure>
+    </div>
+    <div class="row">
+      <figure class="shot" id="t1941" data-t="1181" style="--c:1 / 6;--y:0px;--m:82%;--r:0.8000">
+        <button class="frame" type="button" data-src="assets/media/day/krishna-sketch.jpg" data-caption="19:41 · Krishna, behind the flowers · 28 May 2026"><img src="assets/media/day/krishna-sketch-s.jpg" srcset="assets/media/day/krishna-sketch-s.jpg 800w, assets/media/day/krishna-sketch.jpg 1080w" sizes="(max-width:760px) 82vw, 36vw" width="1080" height="1350" alt="Ink drawing of Krishna playing the flute, seen past a white vase" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-05-28T19:41">19:41</time><span>Krishna, behind the flowers</span><small>28 May</small></figcaption>
+      </figure>
+      <figure class="shot r" id="t2001" data-t="1201" style="--c:8 / 13;--y:210px;--m:82%;--r:0.7500">
+        <button class="frame" type="button" data-src="assets/media/day/light-trail.jpg" data-caption="20:01 · Drawing with light · 9 November 2026"><img src="assets/media/day/light-trail-s.jpg" srcset="assets/media/day/light-trail-s.jpg 750w, assets/media/day/light-trail.jpg 1200w" sizes="(max-width:760px) 82vw, 36vw" width="1200" height="1600" alt="Circle of glowing sparkler trails against a dark night" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-11-09T20:01">20:01</time><span>Drawing with light</span><small>9 November</small></figcaption>
+      </figure>
+    </div>
+    <div class="row">
+      <figure class="shot" id="t2029" data-t="1229" style="--c:3 / 11;--y:0px;--m:100%;--r:1.3333">
+        <button class="frame" type="button" data-src="assets/media/day/moon.jpg" data-caption="20:29 · Crescent moon · 14 November 2026"><img src="assets/media/day/moon-s.jpg" srcset="assets/media/day/moon-s.jpg 1000w, assets/media/day/moon.jpg 1600w" sizes="(max-width:760px) 100vw, 57vw" width="1600" height="1200" alt="Close-up of a crescent moon in a black sky" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-11-14T20:29">20:29</time><span>Crescent moon</span><small>14 November</small></figcaption>
+      </figure>
+    </div>
+    <div class="row">
+      <figure class="shot" id="t2155" data-t="1315" style="--c:7 / 13;--y:0px;--m:100%;--r:0.8000">
+        <button class="frame" type="button" data-src="assets/media/day/fireworks.jpg" data-caption="21:55 · Straight up · 21 November 2026"><img src="assets/media/day/fireworks-s.jpg" srcset="assets/media/day/fireworks-s.jpg 800w, assets/media/day/fireworks.jpg 1080w" sizes="(max-width:760px) 100vw, 43vw" width="1080" height="1350" alt="Fireworks around the edges of a violet sky, the moon in the middle" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-11-21T21:55">21:55</time><span>Straight up</span><small>21 November</small></figcaption>
+      </figure>
+    </div>
+    <div class="row">
+      <figure class="shot" id="t2203" data-t="1323" style="--c:1 / 13;--y:0px;--m:100%;--r:2.4922">
+        <button class="frame" type="button" data-src="assets/media/day/rishikesh-bridge-lights.jpg" data-caption="22:03 · The bridge in its party lights · 4 July 2026"><img src="assets/media/day/rishikesh-bridge-lights-s.jpg" srcset="assets/media/day/rishikesh-bridge-lights-s.jpg 1000w, assets/media/day/rishikesh-bridge-lights.jpg 1600w" sizes="(max-width:760px) 100vw, 86vw" width="1600" height="642" alt="Suspension bridge covered in coloured lights at night" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-07-04T22:03">22:03</time><span>The bridge in its party lights</span><small>4 July</small></figcaption>
+      </figure>
+    </div>
+    <div class="row">
+      <figure class="shot" id="t2205" data-t="1325" style="--c:1 / 6;--y:0px;--m:82%;--r:0.7500">
+        <button class="frame" type="button" data-src="assets/media/day/kanyakumari-under-the-moon.jpg" data-caption="22:05 · Where the mainland ends · 29 July 2026"><img src="assets/media/day/kanyakumari-under-the-moon-s.jpg" srcset="assets/media/day/kanyakumari-under-the-moon-s.jpg 750w, assets/media/day/kanyakumari-under-the-moon.jpg 1200w" sizes="(max-width:760px) 82vw, 36vw" width="1200" height="1600" alt="Lakshya standing on dark rocks by the sea under a bright moon" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-07-29T22:05">22:05</time><span>Where the mainland ends</span><small>29 July</small></figcaption>
+      </figure>
+      <figure class="shot" id="t2220" data-t="1340" style="--c:7 / 13;--y:230px;--m:100%;--r:0.8000">
+        <button class="frame" type="button" data-src="assets/media/day/city-lights.jpg" data-caption="22:20 · Somebody’s whole city · 21 July 2026"><img src="assets/media/day/city-lights-s.jpg" srcset="assets/media/day/city-lights-s.jpg 800w, assets/media/day/city-lights.jpg 1080w" sizes="(max-width:760px) 100vw, 43vw" width="1080" height="1350" alt="City lights far below a red plane wing at night" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-07-21T22:20">22:20</time><span>Somebody’s whole city</span><small>21 July</small></figcaption>
+      </figure>
+    </div>
+    <div class="row">
+      <figure class="shot" id="t2235" data-t="1355" style="--c:2 / 12;--y:0px;--m:100%;--r:1.5399">
+        <button class="frame" type="button" data-src="assets/media/day/rishikesh-shiva-at-night.jpg" data-caption="22:35 · Shiva, keeping watch · 3 July 2026"><img src="assets/media/day/rishikesh-shiva-at-night-s.jpg" srcset="assets/media/day/rishikesh-shiva-at-night-s.jpg 1000w, assets/media/day/rishikesh-shiva-at-night.jpg 1600w" sizes="(max-width:760px) 100vw, 72vw" width="1600" height="1039" alt="Large seated Shiva statue between two Indian flags at night" loading="lazy" decoding="async"></button>
+        <figcaption><time datetime="2026-07-03T22:35">22:35</time><span>Shiva, keeping watch</span><small>3 July</small></figcaption>
+      </figure>
+    </div>
+    <div class="say mid" data-t="1356"><h2>22:36. Phone on charge.</h2></div>
+  </section>
+
+  <section class="made" id="after-midnight">
+    <div class="wrap">
+      <h2>After midnight, the scissors come out.</h2>
+      <p>Everything below is made out of my own photos, with code.</p>
+      <div class="pair">
+      <figure class="shot"><button class="frame" type="button" style="--r:0.8000" data-src="assets/media/day/moon-26-skies.jpg" data-caption="The same moon, 26 skies"><img src="assets/media/day/moon-26-skies-s.jpg" srcset="assets/media/day/moon-26-skies-s.jpg 800w, assets/media/day/moon-26-skies.jpg 1280w" sizes="(max-width:760px) 92vw, 42vw" width="1280" height="1600" alt="Twenty-six photos of the moon in different colours, on black" loading="lazy" decoding="async"></button><figcaption><span>The same moon, 26 skies</span></figcaption></figure>
+      <figure class="shot"><button class="frame" type="button" style="--r:0.8000" data-src="assets/media/day/moon-made-of-moons.jpg" data-caption="One moon, made of moons"><img src="assets/media/day/moon-made-of-moons-s.jpg" srcset="assets/media/day/moon-made-of-moons-s.jpg 800w, assets/media/day/moon-made-of-moons.jpg 1280w" sizes="(max-width:760px) 92vw, 42vw" width="1280" height="1600" alt="A full moon built from hundreds of tiny moon photos" loading="lazy" decoding="async"></button><figcaption><span>One moon, made of moons</span></figcaption></figure>
+      </div>
+      <div class="three">
+      <figure class="shot"><button class="frame" type="button" style="--r:0.8000" data-src="assets/media/day/rangoli-beetle.jpg" data-caption="One very patient beetle"><img src="assets/media/day/rangoli-beetle-s.jpg" srcset="assets/media/day/rangoli-beetle-s.jpg 800w, assets/media/day/rangoli-beetle.jpg 1080w" sizes="(max-width:760px) 70vw, 28vw" width="1080" height="1350" alt="Rangoli in purple and pink made from photos of beetles and flowers" loading="lazy" decoding="async"></button><figcaption><span>One very patient beetle</span></figcaption></figure>
+      <figure class="shot"><button class="frame" type="button" style="--r:0.8000" data-src="assets/media/day/rangoli-lotus.jpg" data-caption="Lotus"><img src="assets/media/day/rangoli-lotus-s.jpg" srcset="assets/media/day/rangoli-lotus-s.jpg 800w, assets/media/day/rangoli-lotus.jpg 1080w" sizes="(max-width:760px) 70vw, 28vw" width="1080" height="1350" alt="Rangoli in green and pink made from photos of lotus petals" loading="lazy" decoding="async"></button><figcaption><span>Lotus</span></figcaption></figure>
+      <figure class="shot"><button class="frame" type="button" style="--r:0.8000" data-src="assets/media/day/rangoli-peacock.jpg" data-caption="Peacock"><img src="assets/media/day/rangoli-peacock-s.jpg" srcset="assets/media/day/rangoli-peacock-s.jpg 800w, assets/media/day/rangoli-peacock.jpg 1080w" sizes="(max-width:760px) 70vw, 28vw" width="1080" height="1350" alt="Rangoli in yellow and blue made from photos of a peacock" loading="lazy" decoding="async"></button><figcaption><span>Peacock</span></figcaption></figure>
+      </div>
+      <p class="river-note">Nine Rishikesh photos from four days, on one river. The river is drawn. Drag it sideways.</p>
+    </div>
+    <div class="river" tabindex="0" role="region" aria-label="Rishikesh panorama, scrolls sideways"><img src="assets/media/day/rishikesh-one-river-panorama.jpg" width="6000" height="797" loading="lazy" decoding="async" alt="Nine places in Rishikesh from night to night, side by side above one flowing river"></div>
+  </section>
+
+  <section class="again wrap">
+    <div>
+      <h2>And then the sun comes up again.</h2>
+      <p>This is the sun you have been moving. It is my photo from 5:59 in the morning on 22 May 2025, and the three dots on it are <a href="https://www.spaceweatherlive.com/en/archive/2025/05/22/dayobs.html">real sunspots</a>. The darkest one is wider than the Earth. The sun looks a little flat because the air near the horizon bends its light.</p>
+      <p><a class="btn" href="#t0540"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>Back to sunrise</a></p>
+    </div>
+    <figure class="bigsun">
+      <img src="assets/media/day/the-sun-large.webp" width="1400" height="1400" loading="lazy" decoding="async" alt="Orange sun with three small dark spots">
+      <span class="spot" aria-hidden="true" style="left:66.03%;top:19.05%"><b>AR 4087</b><i>Earth</i><em></em></span>
+      <span class="spot" aria-hidden="true" style="left:57.82%;top:54.5%"><b>AR 4090</b></span>
+      <span class="spot" aria-hidden="true" style="left:34.48%;top:77.44%"><b>AR 4092</b></span>
+    </figure>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>The moon on this page is mine too, from 9:40 pm on 12 April 2025.</p>
+    <a class="btn" href="index.html">Main page</a>
+  </div>
+</footer>
+
+<dialog class="lightbox" aria-label="Large photo">
+  <button class="lb lb-close" type="button" aria-label="Close"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <button class="lb lb-prev" type="button" aria-label="Previous photo"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button class="lb lb-next" type="button" aria-label="Next photo"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+</dialog>
+
+<script>
+(function () {
+  var $ = function (q, el) { return (el || document).querySelector(q); };
+  var all = function (q, el) { return Array.prototype.slice.call((el || document).querySelectorAll(q)); };
+  var calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* Sky colours through the day: hour, top of the sky, horizon. */
+  var SKY = [
+    [4.8, '#0d0b22', '#2b1f58'], [5.3, '#1b1442', '#5b3679'], [5.8, '#33246a', '#94497d'], [6.1, '#4a3280', '#a24c6c'], [6.22, '#c3a9e2', '#ffb795'],
+    [6.45, '#d9c9ee', '#ffd2b0'], [7.5, '#e4dcf6', '#ffe6c8'], [8.5, '#e8e6fa', '#fdf0df'], [10, '#e9ecfc', '#fbf5ec'],
+    [12.5, '#e6ecfd', '#fbf7f1'], [15, '#ece9fa', '#fcf0de'], [16.5, '#f1e2e8', '#ffe2b4'], [17.4, '#f3cfd0', '#ffcb84'],
+    [17.8, '#eda9ae', '#ffad62'], [18.12, '#dc8ba4', '#ff9560'], [18.22, '#d3809e', '#fb8a58'], [18.34, '#7a4486', '#b44446'], [18.52, '#683981', '#b34040'],
+    [18.95, '#42286e', '#b03a2c'], [19.3, '#2c1f5c', '#8c3558'], [19.7, '#1a1544', '#4c2867'], [20.5, '#100d2c', '#261b55'],
+    [22.6, '#0b0a1a', '#17133a'], [24, '#0b0a1a', '#131028'], [27.4, '#0b0a1a', '#17133a'], [28.8, '#0d0b22', '#2b1f58'], [29.3, '#1b1442', '#5b3679'], [29.8, '#33246a', '#9a4f83']
+  ];
+  function lin(v) { v /= 255; return v <= .04045 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4); }
+  function gam(v) { v = Math.max(0, Math.min(1, v)); return Math.round(255 * (v <= .0031308 ? 12.92 * v : 1.055 * Math.pow(v, 1 / 2.4) - .055)); }
+  function lab(hex) {
+    var n = parseInt(hex.slice(1), 16), r = lin(n >> 16), g = lin(n >> 8 & 255), b = lin(n & 255);
+    var l = Math.cbrt(.4122214708 * r + .5363325363 * g + .0514459929 * b), m = Math.cbrt(.2119034982 * r + .6806995451 * g + .1073969566 * b), s = Math.cbrt(.0883024619 * r + .2817188376 * g + .6299787005 * b);
+    return [.2104542553 * l + .793617785 * m - .0040720468 * s, 1.9779984951 * l - 2.428592205 * m + .4505937099 * s, .0259040371 * l + .7827717662 * m - .808675766 * s];
+  }
+  function rgb(c) {
+    var l = Math.pow(c[0] + .3963377774 * c[1] + .2158037573 * c[2], 3), m = Math.pow(c[0] - .1055613458 * c[1] - .0638541728 * c[2], 3), s = Math.pow(c[0] - .0894841775 * c[1] - 1.291485548 * c[2], 3);
+    return [gam(4.0767416621 * l - 3.3077115913 * m + .2309699292 * s), gam(-1.2684380046 * l + 2.6097574011 * m - .3413193965 * s), gam(-.0041960863 * l - .7034186147 * m + 1.707614701 * s)];
+  }
+  SKY.forEach(function (k) { k[1] = lab(k[1]); k[2] = lab(k[2]); });
+  function mix(a, b, p) { return [a[0] + (b[0] - a[0]) * p, a[1] + (b[1] - a[1]) * p, a[2] + (b[2] - a[2]) * p]; }
+  function skyAt(h) {
+    var i = 1; while (i < SKY.length - 1 && SKY[i][0] < h) i++;
+    var a = SKY[i - 1], b = SKY[i], p = Math.max(0, Math.min(1, (h - a[0]) / (b[0] - a[0])));
+    return [rgb(mix(a[1], b[1], p)), rgb(mix(a[2], b[2], p))];
+  }
+  function lum(c) { return .2126 * lin(c[0]) + .7152 * lin(c[1]) + .0722 * lin(c[2]); }
+  function ramp(x, a, b) { return Math.max(0, Math.min(1, (x - a) / (b - a))); }
+
+  var sky = $('.sky'), stars = $('.stars'), sun = $('.sun'), moon = $('.moon'), clock = $('.clock'), scale = $('.scale'), dot = $('.scale em');
+  var meta = $('meta[name="theme-color"]'), made = $('.made'), shots = all('.shot[data-t]');
+  var START = 290, END = 1776, points = [], words = [], now = null, target = START, last = 0, running = false;
+
+  /* Stars, in the same places every time. */
+  (function () {
+    var seed = 7, f = document.createDocumentFragment();
+    function rnd() { seed = (seed * 16807) % 2147483647; return seed / 2147483647; }
+    for (var i = 0; i < 130; i++) {
+      var s = document.createElement('i'), z = rnd() < .85 ? 1.5 : 2.5;
+      s.style.cssText = 'left:' + (rnd() * 100).toFixed(2) + '%;top:' + (Math.pow(rnd(), 1.4) * 92).toFixed(2) + '%;width:' + z + 'px;height:' + z + 'px;animation-delay:-' + (rnd() * 4).toFixed(2) + 's';
+      f.appendChild(s);
+    }
+    stars.appendChild(f);
+  })();
+
+  /* The clock shows a photo's own minute when that photo is in the middle of the screen. */
+  function measure() {
+    var vh = innerHeight, y0 = scrollY, list = [];
+    shots.forEach(function (s) {
+      var r = $('.frame', s).getBoundingClientRect();
+      list.push([r.top + y0 + r.height / 2 - vh / 2, +s.dataset.t]);
+    });
+    all('.say[data-t]').forEach(function (s) { var r = s.getBoundingClientRect(); list.push([r.top + y0 + r.height / 2 - vh / 2, +s.dataset.t]); });
+    points = [[0, START]];
+    list.forEach(function (p) { var q = points[points.length - 1]; if (p[0] > q[0] && p[1] >= q[1]) points.push(p); });
+    var m = made.getBoundingClientRect().top + y0;
+    points.push([m - vh * .55, 1440]);
+    points.push([Math.max(m, document.documentElement.scrollHeight - vh), END]);
+    words = all('.open h1, .open p, .again .btn, footer .btn, figcaption time, .row figcaption span, .row figcaption small, .say h2, .say p, .made h2, .made .wrap > p, .again h2, .again p, footer p').map(function (e) {
+      var r = e.getBoundingClientRect(); return [r.left, r.top + y0, r.right, r.bottom + y0];
+    });
+  }
+  function timeAt(y) {
+    var i = 1; while (i < points.length - 1 && points[i][0] < y) i++;
+    var a = points[i - 1], b = points[i];
+    return a[1] + (b[1] - a[1]) * Math.max(0, Math.min(1, (y - a[0]) / Math.max(1, b[0] - a[0])));
+  }
+  function two(n) { return (n < 10 ? '0' : '') + n; }
+  /* Words stay readable: a disc fades, as if behind a cloud, while light words cross it. */
+  function crossed(x, y) {
+    var R = sun.offsetWidth / 2 + 10, y0 = scrollY;
+    return words.some(function (r) {
+      var dx = Math.max(r[0] - x, 0, x - r[2]), dy = Math.max(r[1] - y0 - y, 0, y - r[3] + y0); return dx * dx + dy * dy < R * R;
+    });
+  }
+  function draw(t) {
+    var h = t / 60, c = skyAt(h), W = innerWidth, H = innerHeight;
+    var a = 'rgb(' + c[0].join() + ')', b = 'rgb(' + c[1].join() + ')';
+    sky.style.background = 'linear-gradient(' + a + ',' + b + ')';
+    meta.setAttribute('content', '#' + c[0].map(function (v) { return (v < 16 ? '0' : '') + v.toString(16); }).join(''));
+    var lo = Math.min(lum(c[0]), lum(c[1])), hi = Math.max(lum(c[0]), lum(c[1]));
+    var day = (lo + .05) / (.0082 + .05) > (.9 + .05) / (hi + .05); document.body.classList.toggle('day', day);
+    stars.style.opacity = Math.max(1 - ramp(h, 4.9, 6), ramp(h, 19.2, 20.3) * (1 - ramp(h, 28.9, 30))).toFixed(3);
+    var p = ((h > 27 ? h - 24 : h) - 5.85) / 13.25, s = Math.sin(Math.PI * p), sx = -W, sy = 0;
+    if (p > -.3 && p < 1.3) { sx = (.5 - .42 * Math.cos(Math.PI * p)) * W; sy = (.94 - (s < 0 ? 1.6 : .76) * s) * H; }
+    sun.style.transform = 'translate(' + sx.toFixed(1) + 'px,' + sy.toFixed(1) + 'px)';
+    sun.style.setProperty('--low', (.62 * (1 - ramp(s, .05, .55))).toFixed(3));
+    var q = ((h < 12 ? h + 24 : h) - 18.7) / 10.8, z = Math.sin(Math.PI * q), mx = -W, my = 0;
+    if (q > -.12 && q < 1.12) { mx = (.5 - .42 * Math.cos(Math.PI * q)) * W; my = (.94 - (z < 0 ? 1.6 : .76) * z) * H; }
+    moon.style.transform = 'translate(' + mx.toFixed(1) + 'px,' + my.toFixed(1) + 'px)';
+    sun.classList.toggle('veil', !day && crossed(sx, sy)); moon.classList.toggle('veil', !day && crossed(mx, my));
+    var n = Math.round(t) % 1440; clock.textContent = two(Math.floor(n / 60)) + ':' + two(n % 60);
+    dot.style.top = Math.max(0, Math.min(100, (t - 300) / 10.8)) + '%'; scale.classList.toggle('off', t > 1435);
+  }
+  function frame(ms) {
+    var d = target - now, dt = last ? Math.min(100, ms - last) : 16; last = ms;
+    if (calm || Math.abs(d) < .15) { now = target; running = false; last = 0; } else { now += d * (1 - Math.exp(-dt / 95)); requestAnimationFrame(frame); }
+    draw(now);
+  }
+  function kick() { target = timeAt(scrollY); if (now === null) now = target; if (!running) { running = true; requestAnimationFrame(frame); } }
+  addEventListener('scroll', kick, { passive: true });
+  function again() { measure(); now = null; kick(); }
+  addEventListener('resize', again); addEventListener('load', again);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(again);
+  again();
+
+  /* Click anywhere on the day line to go to that hour. */
+  scale.addEventListener('click', function (e) {
+    var r = scale.getBoundingClientRect(), m = 300 + 1080 * (e.clientY - r.top) / r.height, best = shots[0];
+    shots.forEach(function (s) { if (Math.abs(s.dataset.t - m) < Math.abs(best.dataset.t - m)) best = s; });
+    best.scrollIntoView({ block: 'center' });
+  });
+
+  /* Photos fade in as they arrive. */
+  var io = new IntersectionObserver(function (en) {
+    en.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -6% 0px' });
+  all('.shot').forEach(function (s) { io.observe(s); });
+
+  /* Large view. */
+  var box = $('.lightbox'), big = $('.lightbox img'), cap = $('.lightbox figcaption'), tiles = all('.frame'), at = 0;
+  function show(n) {
+    at = (n + tiles.length) % tiles.length; var t = tiles[at];
+    big.removeAttribute('src'); big.alt = $('img', t).alt; big.src = t.dataset.src; cap.textContent = t.dataset.caption;
+  }
+  tiles.forEach(function (t, n) { t.addEventListener('click', function () { show(n); box.showModal(); }); });
+  $('.lb-close').addEventListener('click', function () { box.close(); });
+  $('.lb-prev').addEventListener('click', function () { show(at - 1); });
+  $('.lb-next').addEventListener('click', function () { show(at + 1); });
+  box.addEventListener('click', function (e) { if (e.target === box) box.close(); });
+  box.addEventListener('keydown', function (e) { if (e.key === 'ArrowRight') show(at + 1); if (e.key === 'ArrowLeft') show(at - 1); });
+
+  /* The river can be dragged with a mouse. */
+  var river = $('.river'), from = null;
+  river.addEventListener('pointerdown', function (e) { if (e.pointerType === 'mouse') { from = [e.clientX, river.scrollLeft]; river.classList.add('drag'); river.setPointerCapture(e.pointerId); } });
+  river.addEventListener('pointermove', function (e) { if (from) river.scrollLeft = from[1] - (e.clientX - from[0]); });
+  ['pointerup', 'pointercancel'].forEach(function (k) { river.addEventListener(k, function () { from = null; river.classList.remove('drag'); }); });
+})();
+</script>
+</body>
+</html>
