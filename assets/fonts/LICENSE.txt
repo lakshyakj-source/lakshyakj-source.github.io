@@ -1,7 +1,24 @@
-Fonts bundled from Fontsource. All are licensed under the SIL Open Font License 1.1.
+All fonts in this folder are licensed under the SIL Open Font License 1.1.
+
+From Fontsource:
 Fraunces (Undercase Type), Inter (Rasmus Andersson), JetBrains Mono (JetBrains).
 
-Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces) Fraunces-Italic[SOFT,WONK,opsz,wght].ttf: Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)
+Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)
+Copyright 2016 The Inter Project Authors (github.com/rsms/inter)
+Copyright 2020 The JetBrains Mono Project Authors (github.com/JetBrains/JetBrainsMono)
+
+From Google Fonts, cut down to the letters this website uses:
+caprasimo.woff2: Copyright 2023 The Caprasimo Project Authors (github.com/docrepair-fonts/caprasimo-fonts)
+rozha.woff2 (Rozha One): Copyright (c) 2014, Indian Type Foundry (info@indiantypefoundry.com)
+yatra.woff2 (Yatra One): Copyright 2014 The Yatra Project Authors
+shrikhand.woff2: Copyright (c) 2015 Jonny Pinhorn (jonpinhorn.typedesign@gmail.com)
+spartan.woff2 (League Spartan): Copyright 2020 The League Spartan Project Authors (github.com/theleagueof/league-spartan)
+playwrite.woff2 (Playwrite FR Trad): Copyright 2023 The Playwrite Project Authors (github.com/TypeTogether/Playwrite)
+staatliches.woff2: Copyright 2018 The Staatliches Project Authors (github.com/googlefonts/staatliches)
+kalam.woff2, kalam-bold.woff2 (Kalam): Copyright (c) 2014 Indian Type Foundry (info@indiantypefoundry.com)
+modak.woff2 (Modak): Copyright (c) 2015 Ek Type (www.ektype.in)
+matchbox-sans.woff2: a renamed cut of Josefin Sans. Copyright 2010 The Josefin Sans Project Authors
+  (github.com/ThomasJockin/JosefinSansFont-master), with Reserved Font Name "Josefin Sans".
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

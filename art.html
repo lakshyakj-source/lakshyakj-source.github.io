@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Art · Lakshya Jangra</title>
+<meta name="description" content="Birds, a tree, a lion without a jaw and an old notebook. Drawings and paintings by Lakshya Jangra.">
+<meta property="og:title" content="Art · Lakshya Jangra">
+<meta property="og:description" content="Mostly birds. One tree, one rose, and a lion who doesn’t know he isn’t finished.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lakshya Jangra">
+<meta property="og:url" content="https://lakshyakj-source.github.io/art.html">
+<meta property="og:image" content="https://lakshyakj-source.github.io/assets/share-art.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="An ink drawing of a bird in flight over the words Mostly birds">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://lakshyakj-source.github.io/art.html">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<meta name="theme-color" content="#fbf7f1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236a3df0'/%3E%3Cstop offset='.5' stop-color='%23e3266f'/%3E%3Cstop offset='1' stop-color='%23ff7a1a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='27' font-weight='700' text-anchor='middle' fill='white'%3ELJ%3C/text%3E%3C/svg%3E">
+<script>
+  /* Pick the theme before the page paints, so there is no flash. */
+  document.documentElement.classList.add('js');
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('lj-theme'); } catch (e) {}
+    if (t !== 'light' && t !== 'dark') {
+      t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    document.documentElement.setAttribute('data-theme', t);
+  })();
+</script>
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+<link rel="preload" href="assets/fonts/fraunces-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/draw.css">
+<link rel="preload" href="assets/media/draw/bird.webp" as="image" type="image/webp">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="index.html" aria-label="Lakshya Jangra, home">
+      <span class="brand-mark" aria-hidden="true">LJ</span><span class="brand-name">Lakshya Jangra</span>
+    </a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a class="n-work" href="work.html">Work</a></li>
+        <li><a class="n-photo" href="photos.html">Photography</a></li>
+        <li><a class="n-art active" href="art.html" aria-current="page">Art</a></li>
+        <li class="on-page"><a href="index.html#about">About</a></li>
+        <li class="on-page"><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+        <svg class="i moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="i sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="drawn">
+
+<!-- ================= THE BIRD THAT DRAWS ITSELF ================= -->
+<section class="fly" id="top" aria-labelledby="h-fly" data-tally="bird">
+  <div class="stage">
+    <h1 id="h-fly"><span>Mostly</span> <span>birds.</span></h1>
+    <button class="ink" id="bird" type="button" data-src="assets/media/draw/bird-big.webp" data-caption="Black ink, Friday, 1 August 2025" data-alt="Ink drawing of a small bird in flight, both wings open and every feather drawn">
+      <img src="assets/media/draw/bird.webp" width="1080" height="1434" alt="Ink drawing of a small bird in flight, both wings open and every feather drawn" fetchpriority="high"><canvas aria-hidden="true"></canvas>
+    </button>
+  </div>
+  <div class="reel">
+    <ol>
+      <li><button type="button" data-stop="1" aria-label="Go to the photo from 5:42 pm"><img src="assets/media/draw/bird-1.webp" width="228" height="303" alt=""></button></li>
+      <li><button type="button" data-stop="2" aria-label="Go to the photo from 6:41 pm"><img src="assets/media/draw/bird-2.webp" width="228" height="303" alt=""></button></li>
+      <li><button type="button" data-stop="3" aria-label="Go to the photo from 6:58 pm"><img src="assets/media/draw/bird-3.webp" width="228" height="303" alt=""></button></li>
+      <li><button type="button" data-stop="4" aria-label="Go to the photo from 8:16 pm"><img src="assets/media/draw/bird-4.webp" width="228" height="303" alt=""></button></li>
+      <li><button type="button" data-stop="5" aria-label="Go to the photo from 8:21 pm"><img src="assets/media/draw/bird-5.webp" width="228" height="303" alt=""></button></li>
+    </ol>
+    <input id="scrub" type="range" min="0" max="1000" value="1000" aria-label="Move through the drawing">
+    <div class="line"><p class="clock" id="clock">8:21 pm</p><button class="play" id="play" type="button">Draw it again</button></div>
+    <p class="note">I stopped five times to photograph it. Those five are real. The strokes in between are the computer’s guess.</p>
+  </div>
+</section>
+
+<!-- ================= THE EAGLE ================= -->
+<section class="eagle" id="eagle" aria-labelledby="h-eagle" data-tally="bird">
+  <div class="pin">
+    <button class="ink" id="eye" type="button" data-src="assets/media/draw/eagle.webp" data-caption="Blue pen, Thursday, 31 July 2025" data-alt="An eagle’s head drawn in blue pen, with a sharp eye and a heavy curved beak">
+      <img src="assets/media/draw/eagle.webp" width="2178" height="1567" loading="lazy" decoding="async" alt="An eagle’s head drawn in blue pen, with a sharp eye and a heavy curved beak"><canvas aria-hidden="true"></canvas>
+    </button>
+    <p class="look" aria-hidden="true">He is looking at you.</p>
+    <div class="words"><h2 id="h-eagle">One blue pen.</h2><p>Thursday, 31 July 2025.<br>The evening before the bird.</p></div>
+  </div>
+</section>
+
+<!-- ================= THE TREE ================= -->
+<section class="tree" id="tree" aria-labelledby="h-tree" data-tally="other">
+  <button class="cord" id="cord" type="button" aria-pressed="false" aria-label="Warm light"><i></i><b></b><span>pull</span></button>
+  <div class="wrap">
+    <div class="words">
+      <h2 id="h-tree" class="reveal">Spring took 28&nbsp;minutes.</h2>
+      <p class="reveal" style="--d:1">Saturday, 2 August 2025, the evening after. At 5:31 the branches were bare, all but one. At 5:59 every leaf was on.</p>
+      <button class="flat" id="grow" type="button">Winter again</button>
+    </div>
+    <button class="ink" id="wood" type="button" data-src="assets/media/draw/tree-big.webp" data-caption="Blue pen, Saturday, 2 August 2025" data-alt="A leaning tree with a hatched trunk and small feathery leaves, drawn in blue pen">
+      <img src="assets/media/draw/tree.webp" width="1200" height="1602" loading="lazy" decoding="async" alt="A leaning tree with a hatched trunk and small feathery leaves, drawn in blue pen"><canvas aria-hidden="true"></canvas>
+    </button>
+  </div>
+</section>
+
+<!-- ================= THE ROSE ================= -->
+<section class="rose" id="rose" aria-labelledby="h-rose" data-tally="other">
+  <div class="wrap">
+    <figure class="dew" id="dew">
+      <img src="assets/media/draw/rose.webp" width="1156" height="1400" loading="lazy" decoding="async" alt="A pale pink rose with orange inside its petals, in colour pencil">
+      <img class="wet" src="assets/media/draw/rose-dew.webp" width="1156" height="1400" loading="lazy" decoding="async" alt="">
+      <button class="lens" id="lens" type="button" aria-label="Lens. Move it with the arrow keys to look for dewdrops."></button>
+    </figure>
+    <div class="words">
+      <h2 id="h-rose" class="reveal">The dew dried.</h2>
+      <p class="reveal" style="--d:1">On 29 March 2025, at 6:42 in the evening, there were four drops of dew on this rose. By 11:08 I had coloured over all of them.</p>
+      <p class="reveal" style="--d:2">Under the lens it is still 6:42.</p>
+      <p class="found" id="found" role="status">Four drops to find</p>
+      <button class="flat" type="button" data-src="assets/media/draw/rose-big.webp" data-caption="Colour pencil, 29 March 2025" data-alt="A pale pink rose with orange inside its petals, in colour pencil">See the rose large</button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= THE LION ================= -->
+<section class="lion" id="lion" aria-labelledby="h-lion" data-tally="other">
+  <div class="wrap">
+    <div class="words">
+      <h2 id="h-lion"><span class="sr">He doesn’t know he isn’t finished.</span><span aria-hidden="true">He doesn’t know he isn’t finishe<i>d</i></span></h2>
+      <p>4 October 2025. All that roar, and his lower jaw is still a few pencil lines.</p>
+      <button class="flat" id="jaw" type="button" aria-pressed="false">Show the pencil lines</button>
+    </div>
+    <figure class="sheet reveal">
+      <button class="pic" type="button" data-src="assets/media/draw/lion-big.webp" data-caption="Colour pencil, 4 October 2025, not finished" data-alt="A roaring lion in yellow, orange and black. The lower jaw is missing.">
+        <img src="assets/media/draw/lion.webp" width="1125" height="1500" loading="lazy" decoding="async" alt="A roaring lion in yellow, orange and black. The lower jaw is missing.">
+        <img class="plan" src="assets/media/draw/lion-plan.webp" loading="lazy" decoding="async" alt="">
+      </button>
+    </figure>
+  </div>
+</section>
+
+<!-- ================= THE CRAYONS ================= -->
+<section class="wax" id="crayons" aria-labelledby="h-wax" data-tally="other">
+  <h2 id="h-wax">Not a<br>bird.</h2>
+  <p>Crayons, 28 September 2025.<br>I looked twice. Still not a bird.</p>
+  <button class="flat" type="button" data-src="assets/media/draw/crayon-big.webp" data-caption="Crayons, 28 September 2025" data-alt="Loops, dots, stripes and stars in every colour of crayon">See the whole sheet</button>
+</section>
+
+<!-- ================= THE PAINTED BIRD ================= -->
+<section class="kit" id="kit" aria-labelledby="h-kit" data-tally="bird">
+  <div class="pin">
+    <header><h2 id="h-kit">Some assembly required.</h2><p class="how">Scroll to put him together. No tools needed.</p></header>
+    <button class="toy" id="toy" type="button" data-src="assets/media/draw/parts-big.webp" data-caption="Paint, 6 October 2025" data-alt="A painted bird with a blue neck and head, a red and an orange tail, a green egg inside, and an orange sun">
+      <img class="whole" src="assets/media/draw/parts-big.webp" width="1555" height="2200" loading="lazy" decoding="async" alt="A painted bird with a blue neck and head, a red and an orange tail, a green egg inside, and an orange sun">
+    </button>
+    <p class="done">6 October 2025. I painted him in separate pieces, so he comes in separate pieces. None left over.</p>
+  </div>
+</section>
+
+<!-- ================= THE BOOKMARKS ================= -->
+<section class="marks" id="bookmarks" aria-labelledby="h-marks" data-tally="other">
+  <button class="mark m-fire" type="button" data-src="assets/media/draw/mark-fire-big.webp" data-caption="Paint, 12 October 2025" data-alt="Bookmark painted as red and yellow fire, a flame curling up from below"><i></i><img src="assets/media/draw/mark-fire.webp" width="295" height="1200" loading="lazy" decoding="async" alt="Bookmark painted as red and yellow fire, a flame curling up from below"></button>
+  <div class="words">
+    <h2 id="h-marks"><span>One sets the page on&nbsp;fire.</span> <span>The other puts it&nbsp;out.</span></h2>
+    <p>Two bookmarks, 12 October 2025, two minutes past midnight.</p>
+  </div>
+  <button class="mark m-water" type="button" data-src="assets/media/draw/mark-water-big.webp" data-caption="Paint, 12 October 2025" data-alt="Bookmark painted as blue water, a wave falling from above"><i></i><img src="assets/media/draw/mark-water.webp" width="385" height="1200" loading="lazy" decoding="async" alt="Bookmark painted as blue water, a wave falling from above"></button>
+</section>
+
+<!-- ================= THE PEACOCKS ================= -->
+<section class="mor" id="peacocks" aria-labelledby="h-mor" data-set>
+  <button class="pic old" type="button" data-tally="bird" data-src="assets/media/draw/old-peacock-big.webp" data-caption="Colour pencil, around 2015" data-alt="A peacock with its tail open, in colour pencil on a torn page with a water stain">
+    <img src="assets/media/draw/old-peacock.webp" width="1400" height="1078" loading="lazy" decoding="async" alt="A peacock with its tail open, in colour pencil on a torn page with a water stain">
+  </button>
+  <button class="pic new" type="button" data-tally="bird" data-src="assets/media/draw/peacock-big.webp" data-caption="Charcoal pencil, 30 December 2025" data-alt="Head and neck of a peacock in charcoal pencil">
+    <img src="assets/media/draw/peacock.webp" width="1047" height="1700" loading="lazy" decoding="async" alt="Head and neck of a peacock in charcoal pencil">
+  </button>
+  <div class="words">
+    <h2 id="h-mor">Same bird. Ten&nbsp;years later.</h2>
+    <p>The old one, in colour pencil, is from around 2015. The page has met some water and lost an edge since. The new one, in charcoal pencil, is from 30 December 2025.</p>
+  </div>
+</section>
+
+<!-- ================= THE OLD NOTEBOOK ================= -->
+<section class="copy" id="old-pages" aria-labelledby="h-copy" data-set>
+  <div class="wrap">
+    <div class="words">
+      <h2 id="h-copy"><span lang="hi">पुरानी कॉपी</span></h2>
+      <p>My drawing copy from around 2015. Take the pages off one by one.</p>
+      <div class="turnover"><button class="flat" id="next-page" type="button">Open it</button><button class="flat ghost" id="closer" type="button" hidden>Look closer</button></div>
+    </div>
+    <div class="pile" id="pile">
+      <button class="page cover" type="button" aria-label="Open the notebook"><span class="slip"><em><b>Name</b>Lakshya</em><em><b>Year</b>around 2015</em><em><b>Subject</b>Drawing</em></span></button>
+      <figure class="page" data-tally="bird" style="--w:1000;--h:848"><img src="assets/media/draw/old-lunch.webp" width="1000" height="848" loading="lazy" decoding="async" alt="A bright green bird brings a seed to its chick, in colour pencil, signed" data-src="assets/media/draw/old-lunch-big.webp" data-caption="Lunch, around 2015"><figcaption>Lunch.</figcaption></figure>
+      <figure class="page" data-tally="other" style="--w:781;--h:1000"><img src="assets/media/draw/old-fish.webp" width="781" height="1000" loading="lazy" decoding="async" alt="A leaping fish in yellow, green and blue pencil" data-src="assets/media/draw/old-fish-big.webp" data-caption="Not a bird, around 2015"><figcaption>Not a bird. Jumps like one.</figcaption></figure>
+      <figure class="page" data-tally="bird" style="--w:1000;--h:992"><img src="assets/media/draw/old-toucan.webp" width="1000" height="992" loading="lazy" decoding="async" alt="A toucan with a big yellow beak on a branch" data-src="assets/media/draw/old-toucan-big.webp" data-caption="Mostly beak, around 2015"><figcaption>Mostly beak.</figcaption></figure>
+      <figure class="page" data-tally="bird" style="--w:1000;--h:935"><img src="assets/media/draw/old-fireworks.webp" width="1000" height="935" loading="lazy" decoding="async" alt="A green parrot in a basket with red, purple and orange bursts around it" data-src="assets/media/draw/old-fireworks-big.webp" data-caption="A parrot, a basket, a lot of fireworks, around 2015"><figcaption>A parrot, a basket, a lot of fireworks.</figcaption></figure>
+      <figure class="page" data-tally="other" style="--w:762;--h:1000"><img src="assets/media/draw/old-kalash.webp" width="762" height="1000" loading="lazy" decoding="async" alt="A painted pot with a face, covered in small balls of coloured paper" data-src="assets/media/draw/old-kalash-big.webp" data-caption="A pot with a face. The bumps are paper balls. Around 2015"><figcaption>A pot with a face. The bumps are paper balls.</figcaption></figure>
+      <figure class="page" data-tally="bird" style="--w:864;--h:1000"><img src="assets/media/draw/old-parrot.webp" width="864" height="1000" loading="lazy" decoding="async" alt="A blue, green and red parrot sitting on a branch" data-src="assets/media/draw/old-parrot-big.webp" data-caption="Good posture, around 2015"><figcaption>Good posture.</figcaption></figure>
+      <figure class="page" data-tally="bird" style="--w:1000;--h:806"><img src="assets/media/draw/old-sponge.webp" width="1000" height="806" loading="lazy" decoding="async" alt="A bird dabbed in blue, red and green paint, with a round green tail" data-src="assets/media/draw/old-sponge-big.webp" data-caption="Dabbed, not drawn, around 2015"><figcaption>Dabbed, not drawn.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LUNCH ================= -->
+<section class="lunch" id="lunch" aria-labelledby="h-lunch" data-set>
+  <div class="words">
+    <h2 id="h-lunch">Lunch <br>is&nbsp;late.</h2>
+    <p>The small one has been shouting for it since around 2015. This page of the old copy is close to me, so it gets a wall of its own.</p>
+    <div class="turnover"><button class="flat solid" id="feed" type="button">Give it the seed</button><button class="flat ghost" type="button" data-src="assets/media/draw/old-lunch-big.webp" data-caption="Colour pencil, around 2015" data-alt="A bright green bird brings a seed to its chick, in colour pencil, signed">See the page</button></div>
+    <div class="fed" id="fed"><p class="hint">Or carry it over yourself.</p><span class="fan" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><p class="say" aria-live="polite"></p></div>
+  </div>
+  <div class="pair" id="pair">
+    <div class="noise" aria-hidden="true"></div>
+    <img class="body" src="assets/media/draw/pair/body.webp" width="1942" height="1554" style="left:2.875%;top:8.399%;width:97.125%" loading="lazy" decoding="async" draggable="false" alt="A bright green bird with a striped tail holds a seed in its beak. On the same twig sits its chick, with its beak wide open.">
+    <img class="chick" src="assets/media/draw/pair/chick.webp" width="392" height="418" style="left:67.417%;top:14.096%;width:19.625%" loading="lazy" decoding="async" draggable="false" alt="">
+    <img class="parent" src="assets/media/draw/pair/parent.webp" width="469" height="345" style="left:37.833%;top:2.308%;width:23.458%" loading="lazy" decoding="async" draggable="false" alt="">
+    <img class="seed" src="assets/media/draw/pair/seed.webp" width="94" height="110" style="left:58.042%;top:18.222%;width:1.958%" loading="lazy" decoding="async" draggable="false" alt="">
+    <span class="carry" id="carry" aria-hidden="true"></span>
+  </div>
+</section>
+
+<!-- ================= HANUMAN ================= -->
+<section class="quiet" id="quiet" aria-labelledby="h-quiet" data-tally="other">
+  <button class="pic" type="button" data-src="assets/media/draw/hanuman.webp" data-caption="Hanuman, reading. Pencil." data-alt="Young Hanuman sits cross-legged with closed eyes and a smile, holding a book marked राम">
+    <img src="assets/media/draw/hanuman.webp" width="1080" height="1291" loading="lazy" decoding="async" alt="Young Hanuman sits cross-legged with closed eyes and a smile, holding a book marked राम">
+  </button>
+  <h2 id="h-quiet">Quiet, please.</h2>
+  <p>He is reading with his eyes closed.</p>
+</section>
+
+<!-- ================= THE COUNT ================= -->
+<section class="count" id="count" aria-labelledby="h-count">
+  <div class="wrap">
+    <h2 id="h-count">Final count</h2>
+    <dl><div><dt>Birds</dt><dd><span class="sr">10</span><svg data-marks="10" aria-hidden="true"></svg></dd></div><div><dt>Not birds</dt><dd><span class="sr">8</span><svg data-marks="8" aria-hidden="true"></svg></dd></div></dl>
+    <p>Eleven birds, if you count the chick.</p>
+  </div>
+</section>
+
+<nav class="next wrap" aria-label="Other sections">
+  <div class="three">
+      <a class="door d-cut" href="cutouts.html">
+        <span class="pic" aria-hidden="true"><img src="assets/media/art/turn-lotus.jpg" alt="" loading="lazy"></span>
+        <span><b>Cut-outs<svg class="i go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-7 7 7-7 7"/></svg></b><small>What happens to my photos when I find the scissors</small></span>
+      </a>
+      <a class="door d-photo" href="photos.html">
+        <span class="pic slides" aria-hidden="true">
+          <i><img src="assets/media/art/door-1.jpg" width="860" height="640" alt=""><time>18:55</time></i>
+          <i><img src="assets/media/art/door-2.jpg" width="860" height="640" alt="" loading="lazy"><time>22:20</time></i>
+          <i><img src="assets/media/art/door-3.jpg" width="860" height="640" alt="" loading="lazy"><time>05:40</time></i>
+          <i><img src="assets/media/art/door-4.jpg" width="860" height="640" alt="" loading="lazy"><time>08:33</time></i>
+        </span>
+        <span><b>Photography<svg class="i go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-7 7 7-7 7"/></svg></b><small>One day in 37 photos. It took me seven months.</small></span>
+      </a>
+      <a class="door d-work" href="work.html">
+        <svg class="pic" viewBox="0 0 430 170" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="dw-sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#150b3d"/><stop offset="1" stop-color="#5a34e4"/></linearGradient>
+            <linearGradient id="dw-earth" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#55d6ff"/><stop offset=".6" stop-color="#3a3bd6"/></linearGradient>
+            <linearGradient id="dw-ray" gradientUnits="userSpaceOnUse" x1="250" y1="0" x2="380" y2="0"><stop offset="0" stop-color="#ff5f9e"/><stop offset="1" stop-color="#ffb347"/></linearGradient>
+            <g id="dw-sat"><path d="M0-12v-6M0 12v6" stroke="#b9b2e6" stroke-width="2"/><rect x="-10" y="-52" width="20" height="35" rx="2.5" fill="#6b57ff" stroke="#c9c2ff" stroke-width=".8"/><rect x="-10" y="17" width="20" height="35" rx="2.5" fill="#6b57ff" stroke="#c9c2ff" stroke-width=".8"/><path d="M-10-43h20M-10-34.5h20M-10-26h20M0-52v35M-10 26h20M-10 34.5h20M-10 43h20M0 17v35" stroke="#c9c2ff" stroke-opacity=".5" stroke-width=".7"/><rect x="-13" y="-12" width="26" height="24" rx="5" fill="#ffc04d"/><path d="M-9-4c3 2 6-2 9 0s6 2 9 0M-9 4c3 2 6-2 9 0s6 2 9 0" fill="none" stroke="#a65a10" stroke-opacity=".45"/><rect x="12" y="-7" width="8" height="14" rx="2" fill="#f1effb"/><ellipse cx="20.5" cy="0" rx="2" ry="5.5" fill="#15122e" stroke="#fff"/></g>
+          </defs>
+          <rect width="430" height="170" fill="url(#dw-sky)"/><g fill="#fff" opacity=".8"><circle cx="280" cy="100" r="1.2"/><circle cx="421" cy="9" r="1.5"/><circle cx="277" cy="89" r="0.7"/><circle cx="230" cy="20" r="1.2"/><circle cx="390" cy="117" r="0.9"/><circle cx="344" cy="75" r="0.7"/><circle cx="277" cy="7" r="0.9"/><circle cx="358" cy="41" r="0.9"/><circle cx="349" cy="26" r="0.7"/><circle cx="221" cy="85" r="1.5"/><circle cx="214" cy="22" r="0.7"/><circle cx="152" cy="32" r="0.9"/><circle cx="234" cy="117" r="0.9"/><circle cx="298" cy="46" r="0.9"/><circle cx="254" cy="29" r="0.9"/><circle cx="346" cy="44" r="0.7"/><circle cx="334" cy="59" r="0.9"/><circle cx="224" cy="39" r="0.7"/><circle cx="319" cy="44" r="0.7"/><circle cx="323" cy="14" r="1.2"/><circle cx="331" cy="110" r="1.2"/><circle cx="396" cy="95" r="1.2"/><circle cx="244" cy="67" r="1.5"/><circle cx="240" cy="13" r="1.2"/><circle cx="161" cy="101" r="1.2"/><circle cx="356" cy="8" r="1.5"/><circle cx="337" cy="54" r="0.7"/><circle cx="381" cy="11" r="0.9"/><circle cx="250" cy="21" r="0.9"/><circle cx="386" cy="50" r="1.2"/><circle cx="418" cy="38" r="1.5"/><circle cx="205" cy="81" r="1.2"/><circle cx="301" cy="10" r="1.5"/><circle cx="196" cy="32" r="1.2"/></g>
+          <circle cx="338" cy="356" r="226" fill="#7fdcff" opacity=".22"/><circle cx="338" cy="356" r="218" fill="url(#dw-earth)"/>
+          <g transform="rotate(-9 325 72)"><path d="M272 72H366" stroke="url(#dw-ray)" stroke-width="9" opacity=".35"/><path d="M272 72H366" stroke="url(#dw-ray)" stroke-width="2.6"/><path class="spark" d="M272 72H366" stroke="#fff" stroke-width="2.6" stroke-dasharray="3 22"/>
+          <use href="#dw-sat" transform="translate(251 72)"/><use href="#dw-sat" transform="translate(387 72) scale(-1 1)"/></g>
+        </svg>
+        <span><b>Work<svg class="i go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-7 7 7-7 7"/></svg></b><small>Lasers between satellites, cold atoms and one published paper</small></span>
+      </a>
+  </div>
+</nav>
+
+<!-- ================= CONTACT ================= -->
+<section class="contact" id="contact">
+  <div class="blob c1" aria-hidden="true"></div><div class="blob c2" aria-hidden="true"></div>
+  <div class="orbit-deco" aria-hidden="true"><span class="ring"></span><span class="ring r2"></span><span class="ring r3"></span><span class="planet"></span><span class="moon m1"></span><span class="moon m2"></span></div>
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h2 class="reveal">Which one is<br>your <span class="grad">favourite?</span></h2>
+    <p class="lead reveal" style="--d:1">The lion is sure it’s him. Please don’t mention the jaw.</p>
+    <div class="btns reveal" style="--d:2">
+      <a class="btn btn-primary" href="mailto:lakshyakj@gmail.com"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7.5 8.5 6 8.5-6"/></svg>lakshyakj@gmail.com</a>
+      <button class="icon-btn" type="button" data-copy="lakshyakj@gmail.com" data-copy-msg="Email copied" aria-label="Copy email address"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></button>
+      <a class="btn btn-ghost" href="Lakshya_Jangra_Resume.pdf" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>Resume (PDF)</a>
+    </div>
+    <div class="foot">
+      <span>© 2026 Lakshya Jangra · Thiruvananthapuram, India</span>
+      <a href="#top">Back to top <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<dialog class="lightbox" id="lightbox" aria-label="Large picture">
+  <button class="icon-btn lb-btn lb-close" type="button" aria-label="Close"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <button class="icon-btn lb-btn lb-prev" type="button" aria-label="Previous"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+  <figure><div class="lb-media"><img alt=""></div><figcaption></figcaption></figure>
+  <button class="icon-btn lb-btn lb-next" type="button" aria-label="Next"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/site.js"></script>
+<script src="assets/draw.js"></script>
+</body>
+</html>

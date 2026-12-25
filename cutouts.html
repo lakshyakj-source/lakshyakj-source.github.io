@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cut-outs · Lakshya Jangra</title>
+<meta name="description" content="Photos folded into kaleidoscopes, matchboxes, rangolis, movie posters and the slowest magazine in the world. By Lakshya Jangra.">
+<meta property="og:title" content="Cut-outs · Lakshya Jangra">
+<meta property="og:description" content="Mirrors, off duty. Matchboxes, rangolis and four ducks with a plan.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lakshya Jangra">
+<meta property="og:url" content="https://lakshyakj-source.github.io/cutouts.html">
+<meta property="og:image" content="https://lakshyakj-source.github.io/assets/share-cutouts.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A kaleidoscope made from the photo of a lotus, with the words Mirrors, off duty">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://lakshyakj-source.github.io/cutouts.html">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<meta name="theme-color" content="#fbf7f1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236a3df0'/%3E%3Cstop offset='.5' stop-color='%23e3266f'/%3E%3Cstop offset='1' stop-color='%23ff7a1a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='27' font-weight='700' text-anchor='middle' fill='white'%3ELJ%3C/text%3E%3C/svg%3E">
+<script>
+  /* Pick the theme before the page paints, so there is no flash. */
+  document.documentElement.classList.add('js');
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('lj-theme'); } catch (e) {}
+    if (t !== 'light' && t !== 'dark') {
+      t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    document.documentElement.setAttribute('data-theme', t);
+  })();
+</script>
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+<link rel="preload" href="assets/fonts/fraunces-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/cutouts.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="index.html" aria-label="Lakshya Jangra, home">
+      <span class="brand-mark" aria-hidden="true">LJ</span><span class="brand-name">Lakshya Jangra</span>
+    </a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a class="n-work" href="work.html">Work</a></li>
+        <li><a class="n-photo" href="photos.html">Photography</a></li>
+        <li><a class="n-art active" href="art.html" aria-current="true">Art</a></li>
+        <li class="on-page"><a href="index.html#about">About</a></li>
+        <li class="on-page"><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+        <svg class="i moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="i sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ================= THE KALEIDOSCOPE ================= -->
+<section class="turn" id="top" aria-label="Kaleidoscope">
+  <img class="still" src="assets/media/art/turn-lotus.jpg" alt="">
+  <canvas role="img" aria-label="A turning kaleidoscope made from one of my photos"></canvas>
+  <div class="disc"><h1>Mirrors,<br>off duty.</h1></div>
+  <div class="ask">
+    <p class="say" id="say" role="status">Drag to turn it. What is it?</p>
+    <div><button type="button" id="open">Show me the photo</button><button type="button" id="another">Next one</button></div>
+  </div>
+</section>
+
+<section class="lead-in" aria-label="About this page">
+  <div class="wrap">
+    <p>At work, mirrors keep my lasers on target. Here they fold my photos.</p>
+    <div>
+    <p class="how">Every picture on this page started as a photo on my phone. The folding, cutting and lettering is done in code, with an AI holding the scissors.</p>
+    <nav class="jump" aria-label="Rooms">
+      <a href="#matchboxes">Matchboxes</a><a href="#sun">Not a papad</a><a href="#rangolis">Rangolis</a><a href="#ducks">Talaab’s Four</a><a href="#forest">The night forest</a><a href="#aaram-se">Aaram Se</a>
+    </nav>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MATCHBOXES ================= -->
+<section class="room r-match" id="matchboxes" data-set aria-labelledby="h-match">
+  <div class="wrap">
+    <header class="reveal"><h2 id="h-match" lang="hi">माचिस</h2><p class="sub">One lake, six matchboxes</p></header>
+    <ul class="boxes">
+      <li class="reveal"><button class="pic-b box" type="button" data-src="assets/media/art/matchbox-nap.jpg" data-caption="नींद छाप · Safety naps" data-alt="Matchbox label with a sleeping duck, नींद छाप, Safety naps, average contents 40 winks" style="--n:0;--head:#23306b"><span class="tray" aria-hidden="true"></span><img src="assets/media/art/matchbox-nap-s.jpg" srcset="assets/media/art/matchbox-nap-s.jpg 600w, assets/media/art/matchbox-nap.jpg 1080w" sizes="(max-width:760px) 44vw, 27vw" width="1080" height="1350" alt="Matchbox label with a sleeping duck, नींद छाप, Safety naps, average contents 40 winks" loading="lazy" decoding="async"></button></li>
+      <li class="reveal"><button class="pic-b box" type="button" data-src="assets/media/art/matchbox-geese.jpg" data-caption="जोड़ी छाप · A perfect match" data-alt="Matchbox label with two white geese touching beaks, जोड़ी छाप, A perfect match" style="--n:1;--head:#d8321f"><span class="tray" aria-hidden="true"></span><img src="assets/media/art/matchbox-geese-s.jpg" srcset="assets/media/art/matchbox-geese-s.jpg 600w, assets/media/art/matchbox-geese.jpg 1080w" sizes="(max-width:760px) 44vw, 27vw" width="1080" height="1350" alt="Matchbox label with two white geese touching beaks, जोड़ी छाप, A perfect match" loading="lazy" decoding="async"></button></li>
+      <li class="reveal"><button class="pic-b box" type="button" data-src="assets/media/art/matchbox-fish.jpg" data-caption="भूख छाप · Keep wet" data-alt="Matchbox label with a hungry fish, भूख छाप, Keep wet, average contents never enough" style="--n:2;--head:#e2578a"><span class="tray" aria-hidden="true"></span><img src="assets/media/art/matchbox-fish-s.jpg" srcset="assets/media/art/matchbox-fish-s.jpg 600w, assets/media/art/matchbox-fish.jpg 1080w" sizes="(max-width:760px) 44vw, 27vw" width="1080" height="1350" alt="Matchbox label with a hungry fish, भूख छाप, Keep wet, average contents never enough" loading="lazy" decoding="async"></button></li>
+      <li class="reveal"><button class="pic-b box" type="button" data-src="assets/media/art/matchbox-turtle.jpg" data-caption="आराम छाप · Slow burning" data-alt="Matchbox label with a turtle, आराम छाप, Slow burning, one box lasts 100 years" style="--n:3;--head:#4a2414"><span class="tray" aria-hidden="true"></span><img src="assets/media/art/matchbox-turtle-s.jpg" srcset="assets/media/art/matchbox-turtle-s.jpg 600w, assets/media/art/matchbox-turtle.jpg 1080w" sizes="(max-width:760px) 44vw, 27vw" width="1080" height="1350" alt="Matchbox label with a turtle, आराम छाप, Slow burning, one box lasts 100 years" loading="lazy" decoding="async"></button></li>
+      <li class="reveal"><button class="pic-b box" type="button" data-src="assets/media/art/matchbox-pigeon.jpg" data-caption="पहरेदार छाप · Sees all, strikes none" data-alt="Matchbox label with a pigeon on guard, पहरेदार छाप, Sees all, strikes none" style="--n:4;--head:#1c1a2c"><span class="tray" aria-hidden="true"></span><img src="assets/media/art/matchbox-pigeon-s.jpg" srcset="assets/media/art/matchbox-pigeon-s.jpg 600w, assets/media/art/matchbox-pigeon.jpg 1080w" sizes="(max-width:760px) 44vw, 27vw" width="1080" height="1350" alt="Matchbox label with a pigeon on guard, पहरेदार छाप, Sees all, strikes none" loading="lazy" decoding="async"></button></li>
+      <li class="reveal"><button class="pic-b box" type="button" data-src="assets/media/art/matchbox-kite.jpg" data-caption="चील छाप · Strike anywhere" data-alt="Matchbox label with a kite, चील छाप, Strike anywhere, top floor quality" style="--n:5;--head:#e06a14"><span class="tray" aria-hidden="true"></span><img src="assets/media/art/matchbox-kite-s.jpg" srcset="assets/media/art/matchbox-kite-s.jpg 600w, assets/media/art/matchbox-kite.jpg 1080w" sizes="(max-width:760px) 44vw, 27vw" width="1080" height="1350" alt="Matchbox label with a kite, चील छाप, Strike anywhere, top floor quality" loading="lazy" decoding="async"></button></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= NOT A PAPAD ================= -->
+<section class="room r-sun" id="sun" data-set aria-labelledby="h-sun">
+  <div class="wrap">
+    <header class="reveal"><h2 id="h-sun" lang="fr">Ceci n’est pas<br>un papad.</h2><p class="say">It is the sun, one minute before six on a May morning. The pepper is three real sunspots, and the biggest is wider than the whole Earth.</p></header>
+  </div>
+  <div class="figs" tabindex="0" role="region" aria-label="Six figures, scrolls sideways">
+      <button class="pic-b" type="button" data-src="assets/media/art/papad-1.jpg" data-caption="Fig. 1 · Ceci n’est pas un papad" data-alt="The sun on blue, with the words Ceci n’est pas un papad" data-paper="#2746c2"><img src="assets/media/art/papad-1-s.jpg" srcset="assets/media/art/papad-1-s.jpg 600w, assets/media/art/papad-1.jpg 1080w" sizes="(max-width:760px) 78vw, 520px" width="1080" height="1350" alt="The sun on blue, with the words Ceci n’est pas un papad" loading="lazy" decoding="async"></button>
+      <button class="pic-b" type="button" data-src="assets/media/art/papad-2.jpg" data-caption="Fig. 2 · C’est le soleil" data-alt="The sun over a sunset, with the words C’est le soleil" data-paper="#7a3260"><img src="assets/media/art/papad-2-s.jpg" srcset="assets/media/art/papad-2-s.jpg 600w, assets/media/art/papad-2.jpg 1080w" sizes="(max-width:760px) 78vw, 520px" width="1080" height="1350" alt="The sun over a sunset, with the words C’est le soleil" loading="lazy" decoding="async"></button>
+      <button class="pic-b" type="button" data-src="assets/media/art/papad-3.jpg" data-caption="Fig. 3 · Et ça, ce n’est pas du poivre" data-alt="A sunspot beside the Earth at the same scale" data-paper="#fcc865" data-ink="#3a1440"><img src="assets/media/art/papad-3-s.jpg" srcset="assets/media/art/papad-3-s.jpg 600w, assets/media/art/papad-3.jpg 1080w" sizes="(max-width:760px) 78vw, 520px" width="1080" height="1350" alt="A sunspot beside the Earth at the same scale" loading="lazy" decoding="async"></button>
+      <button class="pic-b" type="button" data-src="assets/media/art/papad-4.jpg" data-caption="Fig. 4 · Trois taches, toutes vraies" data-alt="The sun with its three sunspots circled" data-paper="#4f154b"><img src="assets/media/art/papad-4-s.jpg" srcset="assets/media/art/papad-4-s.jpg 600w, assets/media/art/papad-4.jpg 1080w" sizes="(max-width:760px) 78vw, 520px" width="1080" height="1350" alt="The sun with its three sunspots circled" loading="lazy" decoding="async"></button>
+      <button class="pic-b" type="button" data-src="assets/media/art/papad-5.jpg" data-caption="Fig. 5 · Un peu aplati" data-alt="The sun, a little flattened near the horizon" data-paper="#d1392e"><img src="assets/media/art/papad-5-s.jpg" srcset="assets/media/art/papad-5-s.jpg 600w, assets/media/art/papad-5.jpg 1080w" sizes="(max-width:760px) 78vw, 520px" width="1080" height="1350" alt="The sun, a little flattened near the horizon" loading="lazy" decoding="async"></button>
+      <button class="pic-b" type="button" data-src="assets/media/art/papad-6.jpg" data-caption="Fig. 6 · Et dans ton téléphone ?" data-alt="An empty dotted circle where the sun was" data-paper="#2746c2"><img src="assets/media/art/papad-6-s.jpg" srcset="assets/media/art/papad-6-s.jpg 600w, assets/media/art/papad-6.jpg 1080w" sizes="(max-width:760px) 78vw, 520px" width="1080" height="1350" alt="An empty dotted circle where the sun was" loading="lazy" decoding="async"></button>
+  </div>
+  <div class="pager"><button class="back" type="button" aria-label="Previous figure"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-7-7 7 7 7"/></svg></button><output>Fig. 1 of 6</output><button class="fwd" type="button" aria-label="Next figure"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-7 7 7-7 7"/></svg></button></div>
+</section>
+
+<!-- ================= RANGOLIS ================= -->
+<section class="room r-rang" id="rangolis" data-set aria-labelledby="h-rang">
+  <div class="wrap">
+    <header class="reveal"><h2 id="h-rang" lang="hi">एक भी फूल<br>नहीं तोड़ा</h2><p class="sub">Not one flower was picked</p></header>
+    <div class="wheels">
+      <button class="pic-b" type="button" data-src="assets/media/art/rangoli-lotus.jpg" data-caption="कमल · Lotus" data-alt="Rangoli made of lotus petals on green"><img src="assets/media/art/rangoli-lotus-s.jpg" srcset="assets/media/art/rangoli-lotus-s.jpg 600w, assets/media/art/rangoli-lotus.jpg 1080w" sizes="(max-width:760px) 46vw, 370px" width="1080" height="1350" alt="Rangoli made of lotus petals on green" loading="lazy" decoding="async"><img class="disc" src="assets/media/art/rangoli-lotus-s.jpg" width="1080" height="1350" alt="" loading="lazy" decoding="async"></button>
+      <button class="pic-b" type="button" data-src="assets/media/art/rangoli-butterflies.jpg" data-caption="तितली · Butterflies" data-alt="Rangoli made of butterflies on red"><img src="assets/media/art/rangoli-butterflies-s.jpg" srcset="assets/media/art/rangoli-butterflies-s.jpg 600w, assets/media/art/rangoli-butterflies.jpg 1080w" sizes="(max-width:760px) 46vw, 370px" width="1080" height="1350" alt="Rangoli made of butterflies on red" loading="lazy" decoding="async"><img class="disc" src="assets/media/art/rangoli-butterflies-s.jpg" width="1080" height="1350" alt="" loading="lazy" decoding="async"></button>
+      <button class="pic-b" type="button" data-src="assets/media/art/rangoli-lily.jpg" data-caption="कुमुदिनी · Water lily" data-alt="Rangoli made of pink water lilies on blue"><img src="assets/media/art/rangoli-lily-s.jpg" srcset="assets/media/art/rangoli-lily-s.jpg 600w, assets/media/art/rangoli-lily.jpg 1080w" sizes="(max-width:760px) 46vw, 370px" width="1080" height="1350" alt="Rangoli made of pink water lilies on blue" loading="lazy" decoding="async"><img class="disc" src="assets/media/art/rangoli-lily-s.jpg" width="1080" height="1350" alt="" loading="lazy" decoding="async"></button>
+      <button class="pic-b" type="button" data-src="assets/media/art/rangoli-beetle.jpg" data-caption="गुबरैला · One very patient beetle" data-alt="Rangoli made of beetles and flowers on purple"><img src="assets/media/art/rangoli-beetle-s.jpg" srcset="assets/media/art/rangoli-beetle-s.jpg 600w, assets/media/art/rangoli-beetle.jpg 1080w" sizes="(max-width:760px) 46vw, 370px" width="1080" height="1350" alt="Rangoli made of beetles and flowers on purple" loading="lazy" decoding="async"><img class="disc" src="assets/media/art/rangoli-beetle-s.jpg" width="1080" height="1350" alt="" loading="lazy" decoding="async"></button>
+      <button class="pic-b" type="button" data-src="assets/media/art/rangoli-peacock.jpg" data-caption="मोर · Peacock" data-alt="Rangoli made of a peacock and its feathers on yellow"><img src="assets/media/art/rangoli-peacock-s.jpg" srcset="assets/media/art/rangoli-peacock-s.jpg 600w, assets/media/art/rangoli-peacock.jpg 1080w" sizes="(max-width:760px) 46vw, 370px" width="1080" height="1350" alt="Rangoli made of a peacock and its feathers on yellow" loading="lazy" decoding="async"><img class="disc" src="assets/media/art/rangoli-peacock-s.jpg" width="1080" height="1350" alt="" loading="lazy" decoding="async"></button>
+      <button class="pic-b" type="button" data-src="assets/media/art/rangoli-hall.jpg" data-caption="कमल मंडप · The lotus hall" data-alt="Rangoli made of a lit temple hall on dark blue"><img src="assets/media/art/rangoli-hall-s.jpg" srcset="assets/media/art/rangoli-hall-s.jpg 600w, assets/media/art/rangoli-hall.jpg 1080w" sizes="(max-width:760px) 46vw, 370px" width="1080" height="1350" alt="Rangoli made of a lit temple hall on dark blue" loading="lazy" decoding="async"><img class="disc" src="assets/media/art/rangoli-hall-s.jpg" width="1080" height="1350" alt="" loading="lazy" decoding="async"></button>
+    </div>
+    <div class="only">
+      <button class="pic-b" type="button" data-src="assets/media/art/rangoli-photos.jpg" data-caption="बस तस्वीरें लीं · Only pictures were taken" data-alt="The photos the rangolis are made of, laid out in a ring"><img src="assets/media/art/rangoli-photos-s.jpg" srcset="assets/media/art/rangoli-photos-s.jpg 600w, assets/media/art/rangoli-photos.jpg 1080w" sizes="(max-width:760px) 92vw, 500px" width="1080" height="1350" alt="The photos the rangolis are made of, laid out in a ring" loading="lazy" decoding="async"></button>
+      <p>Every petal, wing and feather comes from a photo I took. The beetle was very patient.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOUR DUCKS ================= -->
+<section class="room r-ducks" id="ducks" data-set aria-labelledby="h-duck">
+  <div class="wrap">
+    <header class="reveal"><h2 id="h-duck">Talaab’s <span>Four</span></h2><p class="say">Sunday, 8:39 am. Four ducks. One roti. No witnesses.</p></header>
+  </div>
+  <div class="water" aria-hidden="true">
+    <div class="lane" style="--y:0%;--c:#f0b028;--wave:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='36'%3E%3Cpath d='M0 20C35 2 70 2 105 18S175 34 210 20 262 8 280 20V37H0z' fill='%23f0b028'/%3E%3Cpath d='M0 20C35 2 70 2 105 18S175 34 210 20 262 8 280 20' fill='none' stroke='%23fbd98a' stroke-width='3.5'/%3E%3C/svg%3E&quot;);--s:9s;--w:clamp(60px,8.6vw,128px)"><span class="swim" style="--t:40s;--d:-15s;--b:3.2s"><img src="assets/media/art/duck-brains.webp" width="620" height="300" alt=""></span></div>
+    <div class="lane" style="--y:24%;--c:#ee7626;--wave:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='36'%3E%3Cpath d='M0 20C35 2 70 2 105 18S175 34 210 20 262 8 280 20V37H0z' fill='%23ee7626'/%3E%3Cpath d='M0 20C35 2 70 2 105 18S175 34 210 20 262 8 280 20' fill='none' stroke='%23ffae6b' stroke-width='3.5'/%3E%3C/svg%3E&quot;);--s:7s;--w:clamp(28px,4.2vw,62px)"><span class="swim" style="--t:31s;--d:-5s;--b:2.7s"><img src="assets/media/art/duck-driver.webp" width="620" height="166" alt=""></span></div>
+    <div class="lane" style="--y:46%;--c:#d63a28;--wave:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='36'%3E%3Cpath d='M0 20C35 2 70 2 105 18S175 34 210 20 262 8 280 20V37H0z' fill='%23d63a28'/%3E%3Cpath d='M0 20C35 2 70 2 105 18S175 34 210 20 262 8 280 20' fill='none' stroke='%23f3816a' stroke-width='3.5'/%3E%3C/svg%3E&quot;);--s:8s;--w:clamp(30px,4.4vw,66px)"><span class="swim" style="--t:47s;--d:-30s;--b:3.9s"><img src="assets/media/art/duck-muscle.webp" width="620" height="162" alt=""></span></div>
+    <div class="lane" style="--y:68%;--c:#b22262;--wave:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='36'%3E%3Cpath d='M0 20C35 2 70 2 105 18S175 34 210 20 262 8 280 20V37H0z' fill='%23b22262'/%3E%3Cpath d='M0 20C35 2 70 2 105 18S175 34 210 20 262 8 280 20' fill='none' stroke='%23dc6a9a' stroke-width='3.5'/%3E%3C/svg%3E&quot;);--s:6s;--w:clamp(38px,5.4vw,80px)"><span class="swim" style="--t:36s;--d:-14s;--b:3.0s"><img src="assets/media/art/duck-newguy.webp" width="620" height="204" alt=""></span></div>
+  </div>
+  <div class="cast">
+    <div class="wrap">
+        <button class="pic-b" type="button" data-src="assets/media/art/talaab-brains.jpg" data-caption="The Brains · Had a plan. Forgot it." data-alt="Poster of a duck in sunglasses, The Brains, had a plan, forgot it"><img src="assets/media/art/talaab-brains-s.jpg" srcset="assets/media/art/talaab-brains-s.jpg 600w, assets/media/art/talaab-brains.jpg 1080w" sizes="(max-width:760px) 46vw, 276px" width="1080" height="1350" alt="Poster of a duck in sunglasses, The Brains, had a plan, forgot it" loading="lazy" decoding="async"></button>
+        <button class="pic-b" type="button" data-src="assets/media/art/talaab-driver.jpg" data-caption="The Driver · No licence. No brakes." data-alt="Poster of a duck in sunglasses, The Driver, no licence, no brakes"><img src="assets/media/art/talaab-driver-s.jpg" srcset="assets/media/art/talaab-driver-s.jpg 600w, assets/media/art/talaab-driver.jpg 1080w" sizes="(max-width:760px) 46vw, 276px" width="1080" height="1350" alt="Poster of a duck in sunglasses, The Driver, no licence, no brakes" loading="lazy" decoding="async"></button>
+        <button class="pic-b" type="button" data-src="assets/media/art/talaab-muscle.jpg" data-caption="The Muscle · 3 kg. Mostly feathers." data-alt="Poster of a duck in sunglasses, The Muscle, 3 kg, mostly feathers"><img src="assets/media/art/talaab-muscle-s.jpg" srcset="assets/media/art/talaab-muscle-s.jpg 600w, assets/media/art/talaab-muscle.jpg 1080w" sizes="(max-width:760px) 46vw, 276px" width="1080" height="1350" alt="Poster of a duck in sunglasses, The Muscle, 3 kg, mostly feathers" loading="lazy" decoding="async"></button>
+        <button class="pic-b" type="button" data-src="assets/media/art/talaab-newguy.jpg" data-caption="The New Guy · Only here for the bread." data-alt="Poster of a duck in sunglasses, The New Guy, only here for the bread"><img src="assets/media/art/talaab-newguy-s.jpg" srcset="assets/media/art/talaab-newguy-s.jpg 600w, assets/media/art/talaab-newguy.jpg 1080w" sizes="(max-width:760px) 46vw, 276px" width="1080" height="1350" alt="Poster of a duck in sunglasses, The New Guy, only here for the bread" loading="lazy" decoding="async"></button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= THE NIGHT FOREST ================= -->
+<section class="room r-night" id="forest" data-set aria-labelledby="h-night">
+  <svg class="trails" viewBox="0 0 1000 1000" fill="none" stroke-linecap="round" aria-hidden="true"></svg>
+  <div class="wrap">
+    <header class="reveal"><h2 id="h-night">The forest that <span>stays up all night</span></h2><p class="say">Posters for the Vainu Bappu Observatory in Kavalur. In 1977 it helped find the rings of Uranus.</p></header>
+    <div class="wall">
+      <button class="pic-b" type="button" data-src="assets/media/art/kavalur-1.jpg" data-caption="The forest that stays up all night" data-alt="Poster: A white dome between dark trees under star trails"><img src="assets/media/art/kavalur-1-s.jpg" srcset="assets/media/art/kavalur-1-s.jpg 600w, assets/media/art/kavalur-1.jpg 1080w" sizes="(max-width:760px) 66vw, 224px" width="1080" height="1350" alt="Poster: A white dome between dark trees under star trails" loading="lazy" decoding="async"></button>
+      <button class="pic-b" type="button" data-src="assets/media/art/kavalur-2.jpg" data-caption="He photographed the night. It had a comet in it." data-alt="Poster: A bust of M. K. Vainu Bappu with a comet passing"><img src="assets/media/art/kavalur-2-s.jpg" srcset="assets/media/art/kavalur-2-s.jpg 600w, assets/media/art/kavalur-2.jpg 1080w" sizes="(max-width:760px) 66vw, 224px" width="1080" height="1350" alt="Poster: A bust of M. K. Vainu Bappu with a comet passing" loading="lazy" decoding="async"></button>
+      <button class="pic-b" type="button" data-src="assets/media/art/kavalur-3.jpg" data-caption="Uranus has rings. This forest helped find them." data-alt="Poster: A telescope inside its dome with Uranus above"><img src="assets/media/art/kavalur-3-s.jpg" srcset="assets/media/art/kavalur-3-s.jpg 600w, assets/media/art/kavalur-3.jpg 1080w" sizes="(max-width:760px) 66vw, 224px" width="1080" height="1350" alt="Poster: A telescope inside its dome with Uranus above" loading="lazy" decoding="async"></button>
+      <button class="pic-b" type="button" data-src="assets/media/art/kavalur-4.jpg" data-caption="Do not disturb. It is looking at something very far away." data-alt="Poster: A telescope full of cables under star trails"><img src="assets/media/art/kavalur-4-s.jpg" srcset="assets/media/art/kavalur-4-s.jpg 600w, assets/media/art/kavalur-4.jpg 1080w" sizes="(max-width:760px) 66vw, 224px" width="1080" height="1350" alt="Poster: A telescope full of cables under star trails" loading="lazy" decoding="async"></button>
+      <button class="pic-b" type="button" data-src="assets/media/art/kavalur-5.jpg" data-caption="Made in York. Looks at everything else." data-alt="Poster: An old brass telescope in front of a yellow moon"><img src="assets/media/art/kavalur-5-s.jpg" srcset="assets/media/art/kavalur-5-s.jpg 600w, assets/media/art/kavalur-5.jpg 1080w" sizes="(max-width:760px) 66vw, 224px" width="1080" height="1350" alt="Poster: An old brass telescope in front of a yellow moon" loading="lazy" decoding="async"></button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= AARAM SE ================= -->
+<section class="room r-slow" id="aaram-se" data-set aria-labelledby="h-slow">
+  <div class="wrap">
+    <div class="stand" aria-hidden="true"><img class="here" src="assets/media/art/aaram-1.jpg" width="1080" height="1350" alt="" loading="lazy"><img class="coming" src="assets/media/art/aaram-2.jpg" width="1080" height="1350" alt="" loading="lazy"></div>
+    <div class="words">
+      <header><h2 id="h-slow">Aaram Se</h2><p class="say">The world’s slowest magazine. It is also the slowest animation on this website.</p></header>
+      <p class="clock" id="slow">Issue 2 is sliding in from the right. It gets here in 10 min.</p>
+      <button class="btn" type="button" data-src="assets/media/art/aaram-1.jpg" data-caption="Issue 1 · Lakshya sits down" data-alt="Magazine cover, Aaram Se issue 1, Lakshya sits down">I can’t wait</button>
+      <span hidden data-src="assets/media/art/aaram-2.jpg" data-caption="Issue 2 · Lakshya takes a sip" data-alt="Magazine cover, Aaram Se issue 2, Lakshya takes a sip"></span>
+      <span hidden data-src="assets/media/art/aaram-3.jpg" data-caption="Issue 3 · Lakshya finds the light" data-alt="Magazine cover, Aaram Se issue 3, Lakshya finds the light"></span>
+      <span hidden data-src="assets/media/art/aaram-4.jpg" data-caption="Back page · This page is resting" data-alt="Orange back page with the words This page is resting"></span>
+    </div>
+  </div>
+</section>
+
+<nav class="next wrap" aria-label="Other sections">
+  <h2>Three more rooms</h2>
+  <div class="three">
+      <a class="door d-art" href="art.html">
+        <span class="pic" aria-hidden="true"><img src="assets/media/draw/door-eagle.webp" width="980" height="730" alt=""></span>
+        <span><b>Art<svg class="i go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-7 7 7-7 7"/></svg></b><small>Mostly birds, in pen, pencil and paint</small></span>
+      </a>
+      <a class="door d-photo" href="photos.html">
+        <span class="pic slides" aria-hidden="true">
+          <i><img src="assets/media/art/door-1.jpg" width="860" height="640" alt=""><time>18:55</time></i>
+          <i><img src="assets/media/art/door-2.jpg" width="860" height="640" alt="" loading="lazy"><time>22:20</time></i>
+          <i><img src="assets/media/art/door-3.jpg" width="860" height="640" alt="" loading="lazy"><time>05:40</time></i>
+          <i><img src="assets/media/art/door-4.jpg" width="860" height="640" alt="" loading="lazy"><time>08:33</time></i>
+        </span>
+        <span><b>Photography<svg class="i go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-7 7 7-7 7"/></svg></b><small>One day in 37 photos. It took me seven months.</small></span>
+      </a>
+      <a class="door d-work" href="work.html">
+        <svg class="pic" viewBox="0 0 430 170" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="dw-sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#150b3d"/><stop offset="1" stop-color="#5a34e4"/></linearGradient>
+            <linearGradient id="dw-earth" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#55d6ff"/><stop offset=".6" stop-color="#3a3bd6"/></linearGradient>
+            <linearGradient id="dw-ray" gradientUnits="userSpaceOnUse" x1="250" y1="0" x2="380" y2="0"><stop offset="0" stop-color="#ff5f9e"/><stop offset="1" stop-color="#ffb347"/></linearGradient>
+            <g id="dw-sat"><path d="M0-12v-6M0 12v6" stroke="#b9b2e6" stroke-width="2"/><rect x="-10" y="-52" width="20" height="35" rx="2.5" fill="#6b57ff" stroke="#c9c2ff" stroke-width=".8"/><rect x="-10" y="17" width="20" height="35" rx="2.5" fill="#6b57ff" stroke="#c9c2ff" stroke-width=".8"/><path d="M-10-43h20M-10-34.5h20M-10-26h20M0-52v35M-10 26h20M-10 34.5h20M-10 43h20M0 17v35" stroke="#c9c2ff" stroke-opacity=".5" stroke-width=".7"/><rect x="-13" y="-12" width="26" height="24" rx="5" fill="#ffc04d"/><path d="M-9-4c3 2 6-2 9 0s6 2 9 0M-9 4c3 2 6-2 9 0s6 2 9 0" fill="none" stroke="#a65a10" stroke-opacity=".45"/><rect x="12" y="-7" width="8" height="14" rx="2" fill="#f1effb"/><ellipse cx="20.5" cy="0" rx="2" ry="5.5" fill="#15122e" stroke="#fff"/></g>
+          </defs>
+          <rect width="430" height="170" fill="url(#dw-sky)"/><g fill="#fff" opacity=".8"><circle cx="280" cy="100" r="1.2"/><circle cx="421" cy="9" r="1.5"/><circle cx="277" cy="89" r="0.7"/><circle cx="230" cy="20" r="1.2"/><circle cx="390" cy="117" r="0.9"/><circle cx="344" cy="75" r="0.7"/><circle cx="277" cy="7" r="0.9"/><circle cx="358" cy="41" r="0.9"/><circle cx="349" cy="26" r="0.7"/><circle cx="221" cy="85" r="1.5"/><circle cx="214" cy="22" r="0.7"/><circle cx="152" cy="32" r="0.9"/><circle cx="234" cy="117" r="0.9"/><circle cx="298" cy="46" r="0.9"/><circle cx="254" cy="29" r="0.9"/><circle cx="346" cy="44" r="0.7"/><circle cx="334" cy="59" r="0.9"/><circle cx="224" cy="39" r="0.7"/><circle cx="319" cy="44" r="0.7"/><circle cx="323" cy="14" r="1.2"/><circle cx="331" cy="110" r="1.2"/><circle cx="396" cy="95" r="1.2"/><circle cx="244" cy="67" r="1.5"/><circle cx="240" cy="13" r="1.2"/><circle cx="161" cy="101" r="1.2"/><circle cx="356" cy="8" r="1.5"/><circle cx="337" cy="54" r="0.7"/><circle cx="381" cy="11" r="0.9"/><circle cx="250" cy="21" r="0.9"/><circle cx="386" cy="50" r="1.2"/><circle cx="418" cy="38" r="1.5"/><circle cx="205" cy="81" r="1.2"/><circle cx="301" cy="10" r="1.5"/><circle cx="196" cy="32" r="1.2"/></g>
+          <circle cx="338" cy="356" r="226" fill="#7fdcff" opacity=".22"/><circle cx="338" cy="356" r="218" fill="url(#dw-earth)"/>
+          <g transform="rotate(-9 325 72)"><path d="M272 72H366" stroke="url(#dw-ray)" stroke-width="9" opacity=".35"/><path d="M272 72H366" stroke="url(#dw-ray)" stroke-width="2.6"/><path class="spark" d="M272 72H366" stroke="#fff" stroke-width="2.6" stroke-dasharray="3 22"/>
+          <use href="#dw-sat" transform="translate(251 72)"/><use href="#dw-sat" transform="translate(387 72) scale(-1 1)"/></g>
+        </svg>
+        <span><b>Work<svg class="i go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-7 7 7-7 7"/></svg></b><small>Lasers between satellites, cold atoms and one published paper</small></span>
+      </a>
+  </div>
+</nav>
+
+<!-- ================= CONTACT ================= -->
+<section class="contact" id="contact">
+  <div class="blob c1" aria-hidden="true"></div><div class="blob c2" aria-hidden="true"></div>
+  <div class="orbit-deco" aria-hidden="true"><span class="ring"></span><span class="ring r2"></span><span class="ring r3"></span><span class="planet"></span><span class="moon m1"></span><span class="moon m2"></span></div>
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h2 class="reveal">Which one would<br>you <span class="grad">hang&nbsp;up?</span></h2>
+    <p class="lead reveal" style="--d:1">Tell me your favourite. The ducks have asked me to say it's them.</p>
+    <div class="btns reveal" style="--d:2">
+      <a class="btn btn-primary" href="mailto:lakshyakj@gmail.com"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7.5 8.5 6 8.5-6"/></svg>lakshyakj@gmail.com</a>
+      <button class="icon-btn" type="button" data-copy="lakshyakj@gmail.com" data-copy-msg="Email copied" aria-label="Copy email address"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></button>
+      <a class="btn btn-ghost" href="Lakshya_Jangra_Resume.pdf" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>Resume (PDF)</a>
+    </div>
+    <div class="foot">
+      <span>© 2026 Lakshya Jangra · Thiruvananthapuram, India</span>
+      <a href="#top">Back to top <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<dialog class="lightbox" id="lightbox" aria-label="Large picture">
+  <button class="icon-btn lb-btn lb-close" type="button" aria-label="Close"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <button class="icon-btn lb-btn lb-prev" type="button" aria-label="Previous"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+  <figure><div class="lb-media"><img alt=""></div><figcaption></figcaption></figure>
+  <button class="icon-btn lb-btn lb-next" type="button" aria-label="Next"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/site.js"></script>
+<script src="assets/cutouts.js"></script>
+</body>
+</html>

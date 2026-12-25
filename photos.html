@@ -73,8 +73,11 @@ a{color:inherit}
 .brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:14.5px;justify-self:start;color:#fff;background:rgba(21,18,46,.62);border-radius:14px;padding:3px 14px 3px 3px;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
 .brand span:first-child{width:36px;height:36px;border-radius:11px;background:linear-gradient(100deg,#6a3df0 0%,#e3266f 52%,#e8620a 100%);display:grid;place-items:center;color:#fff;font-family:var(--font-display);font-weight:700;font-size:15px;letter-spacing:.02em}
 .clock{font-family:var(--font-mono);font-weight:500;font-size:19px;letter-spacing:.02em;padding:7px 16px;border-radius:999px;color:#fff;background:rgba(21,18,46,.62);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
-.home{justify-self:end;white-space:nowrap;display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-size:14.5px;font-weight:600;padding:9px 16px;border-radius:999px;color:#fff;background:rgba(21,18,46,.62);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
-.home:hover{background:#15122e}
+.rooms{justify-self:end;display:flex;gap:2px;padding:4px;border-radius:999px;color:#fff;background:rgba(21,18,46,.62);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.rooms a{padding:7px 14px;border-radius:999px;font-size:14.5px;font-weight:600;line-height:1.35;text-decoration:none;white-space:nowrap}
+.rooms a::before{content:"";display:inline-block;width:7px;height:7px;margin-right:8px;border-radius:50%;vertical-align:.09em;background:var(--k)}
+.rooms a:hover,.rooms .here{background:rgba(255,255,255,.16)}
+.n-work{--k:#a58bff} .n-photo{--k:#ffab4a} .n-art{--k:#ff6ea6}
 .scale{position:fixed;z-index:40;right:26px;top:17vh;height:68vh;width:34px;display:none;cursor:pointer}
 .scale::before{content:"";position:absolute;right:0;top:0;bottom:0;width:1px;background:currentColor;opacity:.35}
 .scale i{position:absolute;right:0;width:9px;height:1.5px;background:currentColor;opacity:.75}
@@ -122,6 +125,7 @@ figcaption small{margin-left:auto;font:400 13px/1.4 var(--font-mono);white-space
 .pair figcaption,.three figcaption{max-width:none}
 .river-note{margin-top:120px!important}
 .river{margin-top:26px;overflow-x:auto;overflow-y:hidden;cursor:grab;scrollbar-color:rgba(255,255,255,.4) transparent;-webkit-overflow-scrolling:touch}
+.more-art{margin-top:54px}
 .river.drag{cursor:grabbing;scroll-behavior:auto;user-select:none}
 .river img{height:min(64svh,620px);width:auto;max-width:none;pointer-events:none}
 .again{display:grid;grid-template-columns:5fr 6fr;gap:40px 72px;align-items:center;min-height:100svh;margin-top:90px}
@@ -151,9 +155,11 @@ footer p{max-width:60ch}
 
 @media (max-width:760px){
   .wrap{width:calc(100% - 36px)}
-  .brand span:last-child,.home span{display:none}
+  .brand span:last-child,.rooms .here{display:none}
   .brand{padding:3px}
-  .home{padding:0;width:42px;height:42px;justify-content:center}
+  .rooms{gap:0}
+  .rooms a{padding:7px 10px}
+  .rooms a::before{margin-right:6px}
   .row{display:block;margin-bottom:0}
   .row .shot{width:var(--m,100%);margin:0 0 76px}
   .row .shot.r{margin-left:auto}
@@ -184,9 +190,9 @@ footer p{max-width:60ch}
 
 <header class="bar">
   <div class="wrap">
-    <a class="brand" href="index.html" aria-label="Lakshya Jangra, main page"><span aria-hidden="true">LJ</span><span>Lakshya Jangra</span></a>
+    <a class="brand" href="index.html" aria-label="Lakshya Jangra, home"><span aria-hidden="true">LJ</span><span>Lakshya Jangra</span></a>
     <div class="clock" aria-hidden="true">04:50</div>
-    <a class="home" href="index.html#gallery" aria-label="Main page"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-7-7 7 7 7"/></svg><span>Main page</span></a>
+    <nav class="rooms" aria-label="Main"><a class="n-work" href="work.html">Work</a><a class="n-photo here" href="photos.html" aria-current="page">Photography</a><a class="n-art" href="art.html">Art</a></nav>
   </div>
 </header>
 <div class="scale" aria-hidden="true"><i style="top:3.70%"></i><i style="top:4.17%"></i><i style="top:8.43%"></i><i style="top:9.07%"></i><i style="top:9.17%"></i><i style="top:18.43%"></i><i style="top:19.72%"></i><i style="top:20.09%"></i><i style="top:24.26%"></i><i style="top:24.72%"></i><i style="top:25.09%"></i><i style="top:25.28%"></i><i style="top:25.83%"></i><i style="top:29.63%"></i><i style="top:46.57%"></i><i style="top:55.56%"></i><i style="top:60.83%"></i><i style="top:69.07%"></i><i style="top:69.35%"></i><i style="top:70.00%"></i><i style="top:70.65%"></i><i style="top:70.93%"></i><i style="top:72.78%"></i><i style="top:75.09%"></i><i style="top:76.20%"></i><i style="top:76.94%"></i><i style="top:77.31%"></i><i style="top:77.41%"></i><i style="top:81.39%"></i><i style="top:81.57%"></i><i style="top:83.43%"></i><i style="top:86.02%"></i><i style="top:93.98%"></i><i style="top:94.72%"></i><i style="top:94.91%"></i><i style="top:96.30%"></i><i style="top:97.69%"></i><b style="top:5.56%">6</b><b style="top:22.22%">9</b><b style="top:38.89%">12</b><b style="top:55.56%">15</b><b style="top:72.22%">18</b><b style="top:88.89%">21</b><em></em></div>
@@ -418,6 +424,7 @@ footer p{max-width:60ch}
       <p class="river-note">Nine Rishikesh photos from four days, on one river. The river is drawn. Drag it sideways.</p>
     </div>
     <div class="river" tabindex="0" role="region" aria-label="Rishikesh panorama, scrolls sideways"><img src="assets/media/day/rishikesh-one-river-panorama.jpg" width="6000" height="797" loading="lazy" decoding="async" alt="Nine places in Rishikesh from night to night, side by side above one flowing river"></div>
+    <p class="wrap more-art"><a class="btn" href="cutouts.html">More from the scissors<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-7 7 7-7 7"/></svg></a></p>
   </section>
 
   <section class="again wrap">
@@ -438,7 +445,7 @@ footer p{max-width:60ch}
 <footer>
   <div class="wrap">
     <p>The moon on this page is mine too, from 9:40 pm on 12 April 2025.</p>
-    <a class="btn" href="index.html">Main page</a>
+    <a class="btn" href="index.html">Back to the start</a>
   </div>
 </footer>
 
