@@ -2,7 +2,7 @@
 
 My website: https://lakshyakj-source.github.io/
 
-Four pages of plain HTML, CSS and JavaScript, with no build step:
+Five pages of plain HTML, CSS and JavaScript, with no build step:
 
 - `index.html` is the front door: one beam of light, split three ways
 - `work.html` is my work with lasers, optics and cold atoms
